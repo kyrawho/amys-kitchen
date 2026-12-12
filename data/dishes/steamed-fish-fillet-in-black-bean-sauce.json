@@ -1,0 +1,21 @@
+{
+  "dish": "Steamed fish fillet in black bean sauce",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 36,
+      "date": "2021-02-03",
+      "photo": "20210203_fish fillet steam in black bean sauce.jpg",
+      "main": [
+        "Fish fillet"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "black bean sauce",
+        "scallions"
+      ],
+      "confirm": null,
+      "displayTitle": "Fish fillet in black bean sauce"
+    }
+  ]
+}

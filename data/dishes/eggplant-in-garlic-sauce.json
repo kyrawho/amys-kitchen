@@ -1,0 +1,43 @@
+{
+  "dish": "Eggplant in garlic sauce",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 21,
+      "date": "2020-09-11",
+      "photo": "20200911_eggplant in garlic sauce.jpg",
+      "main": [
+        "chinese eggplant"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "scallions",
+        "red pepper"
+      ],
+      "confirm": null,
+      "vegetarian": true
+    },
+    {
+      "photoNumber": 31,
+      "date": "2020-12-02",
+      "photo": "20201202_eggplant with garlicsauce.jpg",
+      "main": [],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "includeInAlbum": false,
+      "catalogNote": "DUPLICATE, REMOVE"
+    },
+    {
+      "photoNumber": 38,
+      "date": "2021-02-23",
+      "photo": "20210223_eggplant in garlic sauce.jpg",
+      "main": [],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "includeInAlbum": false,
+      "catalogNote": "DUPLICATE, REMOVE"
+    }
+  ]
+}

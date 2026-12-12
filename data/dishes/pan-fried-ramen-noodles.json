@@ -1,0 +1,20 @@
+{
+  "dish": "Pan-fried ramen noodles",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 82,
+      "date": "2024-08-09",
+      "photo": "20240809_pan fried ramen noodles.jpg",
+      "main": [
+        "Ramen noodles",
+        "carrots"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "scallions"
+      ],
+      "confirm": "Confirm toppings and type of cabbage."
+    }
+  ]
+}

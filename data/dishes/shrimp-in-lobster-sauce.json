@@ -1,0 +1,20 @@
+{
+  "dish": "Shrimp in lobster sauce",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 15,
+      "date": "2020-06-22",
+      "photo": "20200622_shrimp in lobster sauce.jpg",
+      "main": [
+        "Shrimp",
+        "lobster sauce"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "scallions"
+      ],
+      "confirm": "Confirm sauce ingredients."
+    }
+  ]
+}

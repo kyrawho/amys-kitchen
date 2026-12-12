@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f1e7">
+  <title>{{site.about}} · {{site.name}}</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">{{site.skipContent}}</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="./">{{site.name}}<span aria-hidden="true">.</span></a>
+      <nav aria-label="{{site.navLabel}}">
+        <a href="./about.html" aria-current="page">{{site.about}}</a>
+        <a href="./album.html">{{site.album}}</a>
+        <a href="./list.html">{{site.generator}}</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell" id="main">
+    <section class="backstory" aria-labelledby="story-title">
+      <h1 id="story-title">{{about.heading}}</h1>
+      <div class="story-copy">
+        <p>{{about.story}}</p>
+        <p>{{about.howToUse}}</p>
+        <p class="story-links"><a href="./album.html">{{about.albumLink}} <span aria-hidden="true">↗</span></a><a href="./list.html">{{about.generatorLink}} <span aria-hidden="true">↗</span></a></p>
+      </div>
+    </section>
+  </main>
+  <footer class="shell footer"><a href="./">{{site.name}}</a></footer>
+</body>
+</html>

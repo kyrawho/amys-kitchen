@@ -1,0 +1,22 @@
+{
+  "dish": "Beefless beef with bitter melon in black bean sauce",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 76,
+      "date": "2023-04-19",
+      "photo": "20230419_beefless beef with bitter melon in black bean sauce.jpg",
+      "main": [
+        "Plant-based beef strips",
+        "bitter melon"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "black bean sauce"
+      ],
+      "confirm": "Confirm green side.",
+      "displayTitle": "Plant-based beef with bitter melon in black bean sauce",
+      "vegetarian": true
+    }
+  ]
+}

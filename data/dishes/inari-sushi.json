@@ -1,0 +1,23 @@
+{
+  "dish": "Inari sushi",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 83,
+      "date": "2024-09-13",
+      "photo": "20240913_inari sushi.jpg",
+      "main": [
+        "Fried tofu pockets",
+        "sushi rice",
+        "kani",
+        "avocado",
+        "cucumber",
+        "seaweed salad"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": "Confirm toppings and sides.",
+      "displayTitle": "Tofu pocket inari sushi with kani"
+    }
+  ]
+}

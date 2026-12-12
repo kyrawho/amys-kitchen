@@ -1,0 +1,22 @@
+{
+  "dish": "Tomato and eggs over rice",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 53,
+      "date": "2022-04-01",
+      "photo": "20220401_tomato & eggs over rice.jpg",
+      "main": [
+        "Tomatoes",
+        "eggs",
+        "beef"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "peanuts"
+      ],
+      "confirm": null,
+      "displayTitle": "Eggs, beef and tomatoes over rice"
+    }
+  ]
+}

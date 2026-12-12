@@ -1,0 +1,21 @@
+{
+  "dish": "Steamed tofu, lily root and mushroom medley",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 49,
+      "date": "2022-01-12",
+      "photo": "20220112_steamed tofu lily root woodear mushroom medley.jpg",
+      "main": [
+        "Tofu",
+        "lily root",
+        "wood ear mushrooms"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": "Confirm lily ingredient and broccoli.",
+      "displayTitle": "Tofu with lily root and mushrooms",
+      "vegetarian": true
+    }
+  ]
+}

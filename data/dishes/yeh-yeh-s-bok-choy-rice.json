@@ -1,0 +1,20 @@
+{
+  "dish": "Yeh Yeh's bok choy rice",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 7,
+      "date": "2020-04-12",
+      "photo": "20200412_Ben Hu_s bak choy rice.jpg",
+      "main": [
+        "Bok choy",
+        "rice"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "displayTitle": "Yeh Yeh’s bok choy rice",
+      "vegetarian": true
+    }
+  ]
+}

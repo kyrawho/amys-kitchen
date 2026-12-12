@@ -1,0 +1,19 @@
+{
+  "dish": "Black cod in scallion oil sauce",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 56,
+      "date": "2022-08-26",
+      "photo": "20220826_black cod in scallion oil sauce.jpg",
+      "main": [
+        "Black cod"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "scallions"
+      ],
+      "confirm": null
+    }
+  ]
+}

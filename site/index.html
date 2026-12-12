@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f1e7">
+  <title>{{site.name}}</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">{{site.skipContent}}</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="./" aria-current="page">{{site.name}}<span aria-hidden="true">.</span></a>
+      <nav aria-label="{{site.navLabel}}">
+        <a href="./about.html">{{site.about}}</a>
+        <a href="./album.html">{{site.album}}</a>
+        <a href="./list.html">{{site.generator}}</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell" id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="kicker">{{home.kicker}}</p>
+        <h1 id="hero-title">{{home.heading}}</h1>
+        <p class="hero-note">{{home.intro}}</p>
+        <a href="./album.html" class="button hero-link">{{home.albumButton}} <span aria-hidden="true">↗</span></a>
+      </div>
+      <figure class="hero-photo" id="hero-photo" hidden>
+        <img id="cover-image" alt="" fetchpriority="high">
+        <figcaption><span id="cover-dish"></span><time id="cover-date"></time></figcaption>
+      </figure>
+    </section>
+  </main>
+  <footer class="shell footer"><a href="./">{{site.name}}</a></footer>
+</body>
+</html>

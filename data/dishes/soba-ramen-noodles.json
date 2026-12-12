@@ -1,0 +1,23 @@
+{
+  "dish": "Soba ramen noodles",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 84,
+      "date": "2024-10-11",
+      "photo": "20241011_soba ramen noodles.jpg",
+      "main": [
+        "Soba noodles",
+        "corn",
+        "bok choy",
+        "menma",
+        "shrimp",
+        "bok choy"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": "Confirm broth and toppings. Bok choy is in the bowl.",
+      "displayTitle": "Shrimp soba ramen"
+    }
+  ]
+}

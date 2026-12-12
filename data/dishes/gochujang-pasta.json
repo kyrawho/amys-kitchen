@@ -1,0 +1,23 @@
+{
+  "dish": "Gochujang pasta",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 86,
+      "date": "2025-03-20",
+      "photo": "20250320_gochujang sauce over pasta.jpg",
+      "main": [
+        "Pasta",
+        "gochujang",
+        "silken tofu"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "scallions"
+      ],
+      "confirm": null,
+      "displayTitle": "Tofu and gochujang pasta",
+      "vegetarian": true
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "dish": "Seafood rice noodle soup",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 9,
+      "date": "2020-05-04",
+      "photo": "20200504_seafood rice noodle soup.jpg",
+      "main": [
+        "fresh head on Shrimp",
+        "rice noodles",
+        "lime"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "fishballs"
+      ],
+      "confirm": "Confirm other seafood."
+    }
+  ]
+}

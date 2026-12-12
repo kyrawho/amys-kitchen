@@ -1,0 +1,21 @@
+{
+  "dish": "Mapo Tofu \"Hu Style\"",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 45,
+      "date": "2021-04-26",
+      "photo": "20210426_mapo tofu - hu style.jpg",
+      "main": [
+        "tofu"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "scallions",
+        "tea egg"
+      ],
+      "confirm": "Confirm sauce and whether it contains meat.",
+      "displayTitle": "Tofu in mapo sauce, Hu style"
+    }
+  ]
+}

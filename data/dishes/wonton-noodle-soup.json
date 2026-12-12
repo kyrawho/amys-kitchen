@@ -1,0 +1,20 @@
+{
+  "dish": "Wonton noodle soup",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 1,
+      "date": "2018-12-06",
+      "photo": "20181206_wonton noodle soup.jpg",
+      "main": [
+        "Wontons",
+        "noodles"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "Cilantro"
+      ],
+      "confirm": null
+    }
+  ]
+}

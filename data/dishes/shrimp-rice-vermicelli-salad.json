@@ -1,0 +1,21 @@
+{
+  "dish": "Shrimp rice vermicelli salad",
+  "salad": true,
+  "observations": [
+    {
+      "photoNumber": 3,
+      "date": "2019-06-11",
+      "photo": "20190611_shrimp rice vermicelli salad.jpg",
+      "main": [
+        "Shrimp",
+        "rice vermicelli",
+        "bean sprouts",
+        "shredded carrots",
+        "lettuce"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null
+    }
+  ]
+}

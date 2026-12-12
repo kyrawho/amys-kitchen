@@ -1,0 +1,17 @@
+{
+  "dish": "Shrimp in lobster-egg sauce",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 70,
+      "date": "2023-03-13",
+      "photo": "20230313_shrimp in lobster-egg.jpg",
+      "main": [],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": "Confirm sauce ingredients.",
+      "includeInAlbum": false,
+      "catalogNote": "DUPLICATE, REMOVE"
+    }
+  ]
+}

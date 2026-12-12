@@ -1,0 +1,91 @@
+{
+  "site": {
+    "name": "Amy’s Kitchen",
+    "navLabel": "Main",
+    "about": "About",
+    "album": "Meal Album",
+    "generator": "List Generator",
+    "skipContent": "Skip to content",
+    "loadError": "The album couldn’t load. Restart the local server and reload this page.",
+    "photoAlt": "Family photo of {dish}",
+    "mealCount": { "one": "{count} meal", "many": "{count} meals" }
+  },
+  "home": {
+    "kicker": "Dinner memories",
+    "heading": "A time capsule spanning six years of Asian meals.",
+    "intro": "A collection of meals from 2020-2026, highlighting healthy cooking and vegetarian-forward cuisine.",
+    "albumButton": "Browse the meal album"
+  },
+  "about": {
+    "heading": "From the camera roll",
+    "story": "Our oldest photos go back to 2018. When COVID kept us home in 2020, the kitchen became a place to try things out. There was hot pot, a bowl of Yeh Yeh’s bok choy rice, and plenty of dinners worth remembering.",
+    "howToUse": "We gathered the photos and their dates in one place so we could find those meals again. Start in the album when you remember a dish, or start with what you’d like to buy and see what we’ve made with it before.",
+    "albumLink": "Explore the meal album",
+    "generatorLink": "Make a shopping list"
+  },
+  "album": {
+    "skip": "Skip to the meal album",
+    "heading": "Meal album",
+    "intro": "Family dinners, dated from the original photos.",
+    "loading": "Loading the album…",
+    "browseLabel": "Browse by year",
+    "allDates": "All dates",
+    "noMatches": "No meals match this selection.",
+    "empty": "There are no photos in the album yet.",
+    "noScript": "Enable JavaScript to browse the local album."
+  },
+  "generator": {
+    "skip": "Skip to the list generator",
+    "heading": "List generator",
+    "intro": "Find meals with the ingredients you want to buy, then add ingredients from a dish.",
+    "chooseIngredients": "Choose ingredients",
+    "clear": "Clear selections",
+    "relatedHeading": "Meals from the album",
+    "relatedIntro": "These meals use all your picks in the main dish.",
+    "noOptions": "No options in the catalog yet.",
+    "noMatches": "No meal uses all these picks. Try removing a selection.",
+    "noScript": "Enable JavaScript to make a shopping list.",
+    "proteinOptions": { "fish": "fish", "other": "other", "beans": "beans", "no-protein": "no protein" }
+  },
+  "meal": {
+    "view": "View meal",
+    "viewLabel": "View meal: {dish}, {date}",
+    "close": "Close",
+    "fromAlbum": "From the family album",
+    "vegetarian": "Vegetarian",
+    "vegetarianNote": "Based on the recorded ingredients.",
+    "mainIngredients": "Main ingredients",
+    "missingIngredients": "The main ingredients are still to be confirmed.",
+    "picturedWith": "Pictured with {sides}.",
+    "catalogNote": "Catalog note — {note}",
+    "plan": "Plan what to buy",
+    "saladNote": "This salad is a meal on its own.",
+    "side": "Vegetable side",
+    "chooseSide": "Choose a vegetable (optional)",
+    "addIns": "Optional add-ins and garnishes",
+    "add": "Add ingredients to shopping list",
+    "preview": "Preview ingredients",
+    "previewNote": "Protein and vegetables from the ingredients recorded so far.",
+    "viewShopping": "View shopping list ↗",
+    "nothingToAdd": "There are no shopping ingredients to add from this meal.",
+    "added": { "one": "Added {count} ingredient.", "many": "Added {count} ingredients." },
+    "alreadyAdded": "This dish is saved and its ingredients are on your shopping list.",
+    "dishOnly": "Dish saved. There are no shopping ingredients to add from this meal."
+  },
+  "cart": {
+    "heading": "Chosen dishes",
+    "empty": "The meals you add will appear here.",
+    "side": "Side: {side}",
+    "addIns": "Add-ins: {ingredients}",
+    "removeLabel": "Remove {dish} from chosen dishes"
+  },
+  "shopping": {
+    "heading": "Shopping list",
+    "empty": "Add ingredients from a dish to start your list.",
+    "remove": "Remove",
+    "removeLabel": "Remove {ingredient} from shopping list",
+    "saveError": "The shopping list couldn’t save in this browser.",
+    "itemCount": { "one": "{count} item", "many": "{count} items" },
+    "categories": { "protein": "Protein", "vegetables": "Vegetables" }
+  }
+}

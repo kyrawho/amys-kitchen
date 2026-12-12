@@ -1,0 +1,20 @@
+{
+  "dish": "Beef lo mein",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 6,
+      "date": "2020-03-02",
+      "photo": "20200302_beef lo mein.jpg",
+      "main": [
+        "Beef",
+        "lo mein noodles"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "scallions"
+      ],
+      "confirm": null
+    }
+  ]
+}

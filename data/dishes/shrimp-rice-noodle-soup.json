@@ -1,0 +1,22 @@
+{
+  "dish": "Shrimp rice noodle soup",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 57,
+      "date": "2022-09-02",
+      "photo": "20220902_shrimp rice noodle soup.jpg",
+      "main": [
+        "Shrimp",
+        "rice noodles",
+        "bell peppers"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "red onions",
+        "cilantro"
+      ],
+      "confirm": "Confirm other toppings and broth."
+    }
+  ]
+}

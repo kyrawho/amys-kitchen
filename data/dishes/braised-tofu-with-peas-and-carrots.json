@@ -1,0 +1,23 @@
+{
+  "dish": "Braised tofu with peas and carrots",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 17,
+      "date": "2020-06-30",
+      "photo": "20200630_braised tofu in brown sauce with peas & carrots.jpg",
+      "main": [
+        "Tofu",
+        "frozen peas",
+        "carrots",
+        "silken tofu",
+        "mushroom"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "displayTitle": "Tofu with peas and carrots",
+      "vegetarian": true
+    }
+  ]
+}

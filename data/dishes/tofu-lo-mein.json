@@ -1,0 +1,21 @@
+{
+  "dish": "Tofu lo mein",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 88,
+      "date": "2025-06-13",
+      "photo": "20250613_tofu lo mein.jpg",
+      "main": [
+        "Firm tofu",
+        "lo mein noodles"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "red onion",
+        "scallions"
+      ],
+      "confirm": "Confirm remaining vegetables."
+    }
+  ]
+}

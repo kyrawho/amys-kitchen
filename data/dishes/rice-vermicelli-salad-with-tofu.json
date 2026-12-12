@@ -1,0 +1,26 @@
+{
+  "dish": "Rice vermicelli salad with tofu",
+  "salad": true,
+  "observations": [
+    {
+      "photoNumber": 16,
+      "date": "2020-06-25",
+      "photo": "20200625_rice vermecilli salad with tofu.jpg",
+      "main": [
+        "Rice vermicelli",
+        "tofu",
+        "carrots",
+        "bean sprouts",
+        "daikon radish"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "cilantro",
+        "scallions"
+      ],
+      "confirm": null,
+      "displayTitle": "Tofu rice vermicelli salad",
+      "vegetarian": true
+    }
+  ]
+}

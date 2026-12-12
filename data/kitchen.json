@@ -1,0 +1,129 @@
+{
+  "vegetableSides": [
+    "bok choy",
+    "broccoli",
+    "chinese broccoli",
+    "napa cabbage",
+    "ong choy",
+    "salad",
+    "spinach",
+    "sugar snap peas",
+    "watercress",
+    "yu choy"
+  ],
+  "vegetablePickerExclusions": [
+    "avocado",
+    "butter lettuce",
+    "choy",
+    "onions",
+    "salad",
+    "scallions"
+  ],
+  "staples": [
+    "rice",
+    "sushi rice"
+  ],
+  "ingredientAliases": {
+    "bean curd": "tofu",
+    "bell peppers": "bell pepper",
+    "chinese eggplant": "eggplant",
+    "daikon radish": "daikon",
+    "dried tofu": "tofu",
+    "firm tofu": "tofu",
+    "fresh head on shrimp": "shrimp",
+    "fried tofu pockets": "tofu",
+    "frozen peas": "peas",
+    "ground beef": "beef",
+    "ground pork": "pork",
+    "marinated tofu": "tofu",
+    "mushroom": "mushrooms",
+    "plant-based beef strips": "plant-based beef",
+    "plant-based ground beef": "plant-based beef",
+    "red onion": "onions",
+    "red onions": "onions",
+    "shredded carrots": "carrots",
+    "silken tofu": "tofu",
+    "sliced beef": "beef",
+    "soft tofu": "tofu",
+    "tea egg": "eggs"
+  },
+  "shoppingCategories": {
+    "protein": [
+      "beef",
+      "black cod",
+      "branzino",
+      "chicken",
+      "chickpeas",
+      "clams",
+      "edamame",
+      "eggs",
+      "fish fillet",
+      "kani",
+      "plant-based beef",
+      "pork",
+      "salmon",
+      "sea bass",
+      "shrimp",
+      "tofu"
+    ],
+    "vegetables": [
+      "artichoke",
+      "avocado",
+      "bamboo shoots",
+      "basil",
+      "bean sprouts",
+      "bell pepper",
+      "bitter melon",
+      "bok choy",
+      "broad beans",
+      "butter lettuce",
+      "carrots",
+      "cauliflower",
+      "celery",
+      "chinese broccoli",
+      "chinese chives",
+      "choy",
+      "cilantro",
+      "corn",
+      "cucumber",
+      "daikon",
+      "dried chilies",
+      "eggplant",
+      "frozen vegetables",
+      "lettuce",
+      "lily root",
+      "lily shoots",
+      "mushrooms",
+      "napa cabbage",
+      "ong choy",
+      "onions",
+      "peas",
+      "red pepper",
+      "salad",
+      "scallions",
+      "shiitake mushrooms",
+      "tomatoes",
+      "watercress",
+      "wood ear mushrooms",
+      "yu choy"
+    ]
+  },
+  "proteinPickerGroups": {
+    "fish": [
+      "black cod",
+      "branzino",
+      "fish fillet",
+      "salmon",
+      "sea bass"
+    ],
+    "other": [
+      "eggs",
+      "kani",
+      "clams"
+    ],
+    "beans": [
+      "chickpeas",
+      "edamame"
+    ]
+  }
+}

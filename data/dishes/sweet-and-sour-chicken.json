@@ -1,0 +1,20 @@
+{
+  "dish": "Sweet and sour chicken",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 33,
+      "date": "2021-01-25",
+      "photo": "20210125_sweet & sour chicken.jpg",
+      "main": [
+        "Chicken",
+        "sweet and sour sauce",
+        "bell peppers"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "displayTitle": "Chicken in sweet and sour sauce"
+    }
+  ]
+}

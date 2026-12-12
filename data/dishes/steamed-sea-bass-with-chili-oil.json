@@ -1,0 +1,20 @@
+{
+  "dish": "Steamed sea bass with chili oil",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 68,
+      "date": "2023-01-26",
+      "photo": "20230126_steamed sea bass with chili sauce.jpg",
+      "main": [
+        "Sea bass"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "chili oil"
+      ],
+      "confirm": null,
+      "displayTitle": "Sea bass with chili oil"
+    }
+  ]
+}

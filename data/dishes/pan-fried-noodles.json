@@ -1,0 +1,31 @@
+{
+  "dish": "Pan-fried noodles",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 34,
+      "date": "2021-01-28",
+      "photo": "20210128_pan fried noodles.jpg",
+      "main": [
+        "Noodles",
+        "bean sprouts"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "scallions"
+      ],
+      "confirm": null
+    },
+    {
+      "photoNumber": 89,
+      "date": "2025-08-15",
+      "photo": "20250815_pan fried noodles.jpg",
+      "main": [],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "includeInAlbum": false,
+      "catalogNote": "DUPLICATE, REMOVE"
+    }
+  ]
+}

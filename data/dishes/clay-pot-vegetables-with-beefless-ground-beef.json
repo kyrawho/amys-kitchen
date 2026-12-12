@@ -1,0 +1,20 @@
+{
+  "dish": "Clay pot vegetables with beefless ground beef",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 66,
+      "date": "2022-11-07",
+      "photo": "20221107_clay pot veg w beefless ground beef.jpg",
+      "main": [
+        "Plant-based ground beef",
+        "clay pot vegetable"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "displayTitle": "Plant-based beef and vegetables in a clay pot",
+      "vegetarian": true
+    }
+  ]
+}

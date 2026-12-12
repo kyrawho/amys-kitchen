@@ -1,0 +1,23 @@
+{
+  "dish": "Rice noodle soup",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 62,
+      "date": "2022-09-29",
+      "photo": "20220929_rice noodle soup.jpg",
+      "main": [
+        "Rice noodles",
+        "choy",
+        "bean sprouts",
+        "taro"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "cilantro",
+        "red onions"
+      ],
+      "confirm": "Confirm protein and broth."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "dish": "Steamed sea bass",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 61,
+      "date": "2022-09-27",
+      "photo": "20220927_steamed sea bass.jpg",
+      "main": [],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": "Confirm root vegetables.",
+      "includeInAlbum": false,
+      "catalogNote": "REMOVE",
+      "displayTitle": "Sea bass, steamed"
+    }
+  ]
+}

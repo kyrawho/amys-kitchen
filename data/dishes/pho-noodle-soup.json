@@ -1,0 +1,17 @@
+{
+  "dish": "Pho noodle soup",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 19,
+      "date": "2020-08-21",
+      "photo": "20200821_pho noodle soup.jpg",
+      "main": [],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": "Confirm protein and broth.",
+      "includeInAlbum": false,
+      "catalogNote": "DUPLICATE, REMOVE"
+    }
+  ]
+}

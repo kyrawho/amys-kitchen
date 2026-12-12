@@ -1,0 +1,22 @@
+{
+  "dish": "California rolls",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 13,
+      "date": "2020-05-27",
+      "photo": "20200527_california rolls.jpg",
+      "main": [
+        "Sushi rice",
+        "seaweed",
+        "avocado",
+        "kani",
+        "cucumber"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": "Confirm crab or imitation crab.",
+      "displayTitle": "Kani California rolls"
+    }
+  ]
+}

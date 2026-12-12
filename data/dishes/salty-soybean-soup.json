@@ -1,0 +1,50 @@
+{
+  "dish": "Salty soybean soup",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 22,
+      "date": "2020-09-13",
+      "photo": "20200913_salty soybean soup.jpg",
+      "main": [],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": "Confirm the soup base and other sides.",
+      "includeInAlbum": false,
+      "catalogNote": "REMOVE"
+    },
+    {
+      "photoNumber": 24,
+      "date": "2020-09-26",
+      "photo": "20200926_salty soybean soup.jpg",
+      "main": [],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": "Confirm the soup base and fruit.",
+      "includeInAlbum": false,
+      "catalogNote": "REMOVE"
+    },
+    {
+      "photoNumber": 27,
+      "date": "2020-10-25",
+      "photo": "20201025_salty soybean soup.jpg",
+      "main": [],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": "Confirm the soup base and fruit.",
+      "includeInAlbum": false,
+      "catalogNote": "REMOVE"
+    },
+    {
+      "photoNumber": 52,
+      "date": "2022-03-13",
+      "photo": "20220313_salty soybean soup.jpg",
+      "main": [],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": "Confirm soup base and dumpling filling.",
+      "includeInAlbum": false,
+      "catalogNote": "REMOVE"
+    }
+  ]
+}

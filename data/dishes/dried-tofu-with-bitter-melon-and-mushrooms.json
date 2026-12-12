@@ -1,0 +1,21 @@
+{
+  "dish": "Dried tofu with bitter melon and mushrooms",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 65,
+      "date": "2022-10-25",
+      "photo": "20221025_dried tofu w bitter melon & mushrooms in black bean sauce.jpg",
+      "main": [
+        "Dried tofu",
+        "bitter melon"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "black bean sauce"
+      ],
+      "confirm": null,
+      "vegetarian": true
+    }
+  ]
+}

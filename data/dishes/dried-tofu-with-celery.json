@@ -1,0 +1,20 @@
+{
+  "dish": "Dried tofu with celery",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 59,
+      "date": "2022-09-22",
+      "photo": "20220922_drief tofu w celery.jpg",
+      "main": [
+        "Dried tofu",
+        "celery",
+        "carrots"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "vegetarian": true
+    }
+  ]
+}

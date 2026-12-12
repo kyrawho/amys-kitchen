@@ -1,0 +1,32 @@
+{
+  "dish": "Noodle soup with sliced meat",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 35,
+      "date": "2021-01-29",
+      "photo": "20210129_noodle soup with slice meat.jpg",
+      "main": [
+        "Noodles",
+        "sliced beef"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "cilantro"
+      ],
+      "confirm": "Confirm meat and broth.",
+      "displayTitle": "Beef noodle soup"
+    },
+    {
+      "photoNumber": 37,
+      "date": "2021-02-11",
+      "photo": "20210211_noodle soup with sliced meat.jpg",
+      "main": [],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": "Confirm meat and broth.",
+      "includeInAlbum": false,
+      "catalogNote": "DUPLICATE, REMOVE"
+    }
+  ]
+}

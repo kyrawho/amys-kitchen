@@ -1,0 +1,22 @@
+{
+  "dish": "Chana saag",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 92,
+      "date": "2025-10-29",
+      "photo": "20251029_chana saag.jpg",
+      "main": [
+        "Chickpeas",
+        "spinach"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "naan"
+      ],
+      "confirm": "Confirm greens and salad.",
+      "displayTitle": "Chickpeas and spinach (chana saag)",
+      "vegetarian": true
+    }
+  ]
+}

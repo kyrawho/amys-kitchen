@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f1e7">
+  <title>{{site.album}} · {{site.name}}</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body data-page="album">
+  <a class="skip-link" href="#album">{{album.skip}}</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="./">{{site.name}}<span aria-hidden="true">.</span></a>
+      <nav aria-label="{{site.navLabel}}">
+        <a href="./about.html">{{site.about}}</a>
+        <a href="./album.html" aria-current="page">{{site.album}}</a>
+        <a href="./list.html">{{site.generator}}</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell album" id="album">
+    <div class="page-intro album-heading">
+      <div>
+        <h1>{{album.heading}}</h1>
+        <p>{{album.intro}}</p>
+      </div>
+      <p id="result-count" data-load-error="{{site.loadError}}" role="status" aria-atomic="true">{{album.loading}}</p>
+    </div>
+    <div class="album-filters">
+      <nav class="chapter-nav" id="chapters" aria-label="{{album.browseLabel}}"></nav>
+    </div>
+    <div id="catalog" class="meal-grid"></div>
+    <noscript><p>{{album.noScript}}</p></noscript>
+  </main>
+  <footer class="shell footer"><a href="./">{{site.name}}</a></footer>
+</body>
+</html>

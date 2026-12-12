@@ -1,0 +1,19 @@
+{
+  "dish": "Ground beef and vegetables over rice",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 18,
+      "date": "2020-07-02",
+      "photo": "20200702_ground beef with veg medley over rice.jpg",
+      "main": [
+        "Ground beef",
+        "bell pepper",
+        "basil"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null
+    }
+  ]
+}

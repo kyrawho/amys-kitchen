@@ -1,0 +1,18 @@
+{
+  "dish": "Roast pork with vegetables",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 71,
+      "date": "2023-03-16",
+      "photo": "20230316_roast pork & vegs.jpg",
+      "main": [
+        "Pork"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "displayTitle": "Pork with vegetables, roasted"
+    }
+  ]
+}

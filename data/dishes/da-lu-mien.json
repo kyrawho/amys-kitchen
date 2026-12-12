@@ -1,0 +1,17 @@
+{
+  "dish": "Da lu mien",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 93,
+      "date": "2025-12-10",
+      "photo": "20251210_da lu mien.jpg",
+      "main": [],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": "Confirm protein and sauce.",
+      "includeInAlbum": false,
+      "catalogNote": "REMOVE"
+    }
+  ]
+}

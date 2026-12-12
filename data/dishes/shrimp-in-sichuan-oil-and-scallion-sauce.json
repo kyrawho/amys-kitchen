@@ -1,0 +1,20 @@
+{
+  "dish": "Shrimp in Sichuan oil and scallion sauce",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 39,
+      "date": "2021-02-26",
+      "photo": "20210226_shrimp in sichuan oil & scallions sauce.jpg",
+      "main": [
+        "Shrimp",
+        "Sichuan oil",
+        "scallions",
+        "dried chilies"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": "Confirm green beans."
+    }
+  ]
+}

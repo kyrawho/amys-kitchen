@@ -1,0 +1,17 @@
+{
+  "dish": "Tofu with peas and carrots in oyster sauce",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 40,
+      "date": "2021-03-02",
+      "photo": "20210302_tofu with peas & carrots in oyster sauce.jpg",
+      "main": [],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "includeInAlbum": false,
+      "catalogNote": "DUPLICATE, REMOVE"
+    }
+  ]
+}

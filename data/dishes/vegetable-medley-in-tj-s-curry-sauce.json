@@ -1,0 +1,31 @@
+{
+  "dish": "Vegetable medley in TJ’s curry sauce",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 75,
+      "date": "2023-04-18",
+      "photo": "20230418_veg medley in TJs curry sauce.jpg",
+      "main": [
+        "Chickpeas",
+        "frozen vegetables",
+        "Trader Joe’s red curry sauce"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": "Confirm vegetable mix and rice.",
+      "displayTitle": "Chickpeas and vegetables in TJ’s curry sauce"
+    },
+    {
+      "photoNumber": 85,
+      "date": "2025-02-24",
+      "photo": "20250224_veg medley in TJs curry sauce.jpg",
+      "main": [],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": "Confirm vegetable mix.",
+      "includeInAlbum": false,
+      "catalogNote": "DUPLICATE, REMOVE"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "dish": "Chicken and noodles in lettuce cups",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 10,
+      "date": "2020-05-05",
+      "photo": "20200505_chicken & noodles w peanut sauce in lettuce cups.jpg",
+      "main": [
+        "Chicken",
+        "spaghetti",
+        "butter lettuce",
+        "peanut sauce"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "peanut butter",
+        "scallions"
+      ],
+      "confirm": "Confirm side and filling."
+    }
+  ]
+}

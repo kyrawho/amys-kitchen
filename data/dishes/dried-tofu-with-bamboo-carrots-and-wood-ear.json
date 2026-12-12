@@ -1,0 +1,21 @@
+{
+  "dish": "Dried tofu with bamboo, carrots and wood ear",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 79,
+      "date": "2023-10-18",
+      "photo": "20231018_dried tofu with bamboo, carrots & woodear.jpg",
+      "main": [
+        "Dried tofu",
+        "bamboo shoots",
+        "carrots",
+        "wood ear mushrooms"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "vegetarian": true
+    }
+  ]
+}

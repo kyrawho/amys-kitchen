@@ -1,0 +1,19 @@
+{
+  "dish": "Branzino in scallion oil sauce",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 67,
+      "date": "2022-12-07",
+      "photo": "20221207_branzino fillet in oil-scallion sauce.jpg",
+      "main": [
+        "Branzino"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "scallions"
+      ],
+      "confirm": "Confirm rice variety."
+    }
+  ]
+}

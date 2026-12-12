@@ -1,0 +1,22 @@
+{
+  "dish": "Steamed tofu and mushroom medley",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 64,
+      "date": "2022-10-17",
+      "photo": "20221017_steamed veg medley of tofu woodear lily shoot & mushroom.jpg",
+      "main": [
+        "Soft tofu",
+        "wood ear mushrooms",
+        "lily shoots",
+        "shiitake mushrooms"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "displayTitle": "Tofu and mushroom medley",
+      "vegetarian": true
+    }
+  ]
+}

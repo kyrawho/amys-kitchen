@@ -1,0 +1,33 @@
+{
+  "dish": "Chicken tikka masala",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 12,
+      "date": "2020-05-21",
+      "photo": "20200521_chicken tikka masala.jpg",
+      "main": [
+        "Chicken",
+        "tikka masala sauce",
+        "naan",
+        "cauliflower"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "naan"
+      ],
+      "confirm": "Confirm yellow side."
+    },
+    {
+      "photoNumber": 30,
+      "date": "2020-11-19",
+      "photo": "20201119_chicken tikka masala.jpg",
+      "main": [],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "includeInAlbum": false,
+      "catalogNote": "DUPLICATE, REMOVE"
+    }
+  ]
+}

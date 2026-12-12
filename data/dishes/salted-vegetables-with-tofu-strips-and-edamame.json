@@ -1,0 +1,21 @@
+{
+  "dish": "Salted vegetables with tofu strips and edamame",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 58,
+      "date": "2022-09-12",
+      "photo": "20220912_salty veg w tofu strips & edamame.jpg",
+      "main": [
+        "Pickled vegetables",
+        "marinated tofu",
+        "edamame"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": "Confirm rice and vegetable type.",
+      "displayTitle": "Tofu strips and edamame with salted vegetables",
+      "vegetarian": true
+    }
+  ]
+}

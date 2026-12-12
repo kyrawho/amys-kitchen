@@ -1,0 +1,21 @@
+{
+  "dish": "Shrimp and eggs over rice",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 4,
+      "date": "2019-11-08",
+      "photo": "20191108_shrimp & eggs over rice.jpg",
+      "main": [
+        "Shrimp",
+        "eggs",
+        "rice"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "peanuts"
+      ],
+      "confirm": null
+    }
+  ]
+}

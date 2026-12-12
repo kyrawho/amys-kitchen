@@ -1,0 +1,17 @@
+{
+  "dish": "Abalone over Chinese broccoli",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 44,
+      "date": "2021-04-22",
+      "photo": "20210422_abalone over chinese broccoli.jpg",
+      "main": [],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "includeInAlbum": false,
+      "catalogNote": "REMOVE"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "dish": "Hot pot",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 8,
+      "date": "2020-04-27",
+      "photo": "20200427_hot pot.jpg",
+      "main": [
+        "Napa cabbage",
+        "choy",
+        "tofu"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "fishballs",
+        "sliced beef"
+      ],
+      "confirm": "Confirm hot pot ingredients and accompaniments.",
+      "displayTitle": "Tofu hot pot"
+    },
+    {
+      "photoNumber": 42,
+      "date": "2021-04-05",
+      "photo": "20210405_hot pot.jpg",
+      "main": [],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": "Confirm hot pot ingredients and accompaniments.",
+      "includeInAlbum": false,
+      "catalogNote": "DUPLICATE, REMOVE"
+    }
+  ]
+}

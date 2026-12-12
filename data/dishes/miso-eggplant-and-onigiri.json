@@ -1,0 +1,22 @@
+{
+  "dish": "Miso Eggplant and Onigiri",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 77,
+      "date": "2023-04-23",
+      "photo": "20230423_182323.jpg",
+      "main": [
+        "Chinese eggplant"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "seaweed",
+        "miso paste",
+        "sushi rice"
+      ],
+      "confirm": "Timestamp-only filename. Confirm main, sides, and seasonings.",
+      "displayTitle": "Miso eggplant and onigiri"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "dish": "Japanese curry over rice",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 48,
+      "date": "2021-12-06",
+      "photo": "20211206_japanese curry over rice.jpg",
+      "main": [
+        "Japanese curry cubes",
+        "potatoes",
+        "carrots"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": "Confirm curry ingredients."
+    }
+  ]
+}

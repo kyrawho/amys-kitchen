@@ -1,0 +1,20 @@
+{
+  "dish": "Seafood sundubu jjigae",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 23,
+      "date": "2020-09-16",
+      "photo": "20200916_seafood sundubu jigae.jpg",
+      "main": [
+        "BCD tofu pack",
+        "mushrooms",
+        "clams",
+        "napa cabbage"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": "Confirm seafood types and broth."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "dish": "Pickled vegetables with broad beans and ground beef",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 63,
+      "date": "2022-10-04",
+      "photo": "20221004_pickled veg w broad beans & ground beef.jpg",
+      "main": [
+        "Pickled vegetables",
+        "broad beans",
+        "ground beef"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "displayTitle": "Ground beef with pickled vegetables and broad beans"
+    }
+  ]
+}

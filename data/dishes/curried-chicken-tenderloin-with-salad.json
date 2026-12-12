@@ -1,0 +1,20 @@
+{
+  "dish": "Curried chicken tenderloin with salad",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 72,
+      "date": "2023-03-27",
+      "photo": "20230327_curried chicken tenderloin with salad.jpg",
+      "main": [
+        "Chicken"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "curry sauce or powder"
+      ],
+      "confirm": "Confirm salad vegetables and dressing.",
+      "displayTitle": "Chicken tenderloin with curry and salad"
+    }
+  ]
+}

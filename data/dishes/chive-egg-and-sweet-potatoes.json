@@ -1,0 +1,19 @@
+{
+  "dish": "Chive egg and sweet potatoes",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 78,
+      "date": "2023-10-13",
+      "photo": "20231013_181727.jpg",
+      "main": [
+        "Chinese chives",
+        "sweet potato"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": "Timestamp-only filename. Confirm main and glaze.",
+      "displayTitle": "Eggs with chives and sweet potatoes"
+    }
+  ]
+}

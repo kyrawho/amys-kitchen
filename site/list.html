@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f1e7">
+  <title>{{site.generator}} · {{site.name}}</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body data-page="list">
+  <a class="skip-link" href="#main">{{generator.skip}}</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="./">{{site.name}}<span aria-hidden="true">.</span></a>
+      <nav aria-label="{{site.navLabel}}">
+        <a href="./about.html">{{site.about}}</a>
+        <a href="./album.html">{{site.album}}</a>
+        <a href="./list.html" aria-current="page">{{site.generator}}</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell album" id="main">
+    <div class="page-intro">
+      <h1>{{generator.heading}}</h1>
+      <p>{{generator.intro}}</p>
+    </div>
+    <div class="list-layout">
+      <section class="ingredient-panel" aria-labelledby="ingredients-title">
+        <h2 id="ingredients-title">{{generator.chooseIngredients}}</h2>
+        <div id="ingredient-pickers"></div>
+        <button type="button" class="clear" id="clear-ingredients" hidden>{{generator.clear}}</button>
+        <p id="picker-error" data-load-error="{{site.loadError}}" role="status"></p>
+      </section>
+      <div class="meal-plan">
+        <section class="chosen-dishes" id="chosen-dishes" tabindex="-1" aria-labelledby="chosen-title">
+          <h2 id="chosen-title">{{cart.heading}}</h2>
+          <p id="chosen-empty">{{cart.empty}}</p>
+          <ul id="chosen-list" class="chosen-list"></ul>
+        </section>
+        <section class="grocery-list shopping" id="shopping-list" tabindex="-1" aria-labelledby="grocery-title">
+          <h2 id="grocery-title">{{shopping.heading}}</h2>
+          <p id="list-count" role="status" aria-atomic="true">{{shopping.empty}}</p>
+          <div id="groceries"></div>
+          <p id="shopping-error" role="status"></p>
+        </section>
+      </div>
+    </div>
+    <section id="related-meals" class="related-meals" aria-labelledby="related-title" hidden>
+      <div class="album-heading">
+        <div>
+          <h2 id="related-title">{{generator.relatedHeading}}</h2>
+          <p>{{generator.relatedIntro}}</p>
+        </div>
+        <p id="result-count" role="status" aria-atomic="true"></p>
+      </div>
+      <div id="catalog" class="meal-grid"></div>
+    </section>
+    <noscript><p>{{generator.noScript}}</p></noscript>
+  </main>
+  <footer class="shell footer"><a href="./">{{site.name}}</a></footer>
+</body>
+</html>

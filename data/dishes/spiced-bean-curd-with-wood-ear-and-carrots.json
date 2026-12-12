@@ -1,0 +1,23 @@
+{
+  "dish": "Spiced bean curd with wood ear and carrots",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 87,
+      "date": "2025-05-14",
+      "photo": "20250514_spiced bean curd w woodear & carrots.jpg",
+      "main": [
+        "Bean curd",
+        "wood ear mushrooms",
+        "carrots"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "scallions"
+      ],
+      "confirm": null,
+      "displayTitle": "Bean curd with wood ear and carrots",
+      "vegetarian": true
+    }
+  ]
+}

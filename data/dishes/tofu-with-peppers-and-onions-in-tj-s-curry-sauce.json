@@ -1,0 +1,34 @@
+{
+  "dish": "Tofu with peppers and onions in TJ’s curry sauce",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 51,
+      "date": "2022-01-27",
+      "photo": "20220127_tofu w peppers & onions in TJs curry sauce.jpg",
+      "main": [
+        "Tofu",
+        "bell peppers",
+        "onions",
+        "Trader Joe’s curry sauce"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null
+    },
+    {
+      "photoNumber": 91,
+      "date": "2025-09-16",
+      "photo": "20250916_tofu w peppers & onions in TJs curry sauce.jpg",
+      "main": [
+        "Tofu",
+        "bell peppers",
+        "onions",
+        "Trader Joe’s yellow curry sauce"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "dish": "Ground beef and peas over rice",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 28,
+      "date": "2020-11-03",
+      "photo": "20201103_ground beef & peas over rice.jpg",
+      "main": [
+        "Ground beef",
+        "peas"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null
+    },
+    {
+      "photoNumber": 32,
+      "date": "2021-01-14",
+      "photo": "20210114_ground beef & peas over rice.jpg",
+      "main": [],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "includeInAlbum": false,
+      "catalogNote": "DUPLICATE, REMOVE"
+    }
+  ]
+}

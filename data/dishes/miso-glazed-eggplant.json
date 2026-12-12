@@ -1,0 +1,21 @@
+{
+  "dish": "Miso-glazed eggplant",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 69,
+      "date": "2023-02-03",
+      "photo": "20230203_miso-glazed eggplant.jpg",
+      "main": [
+        "chinese Eggplant"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "miso paste"
+      ],
+      "confirm": null,
+      "displayTitle": "Eggplant with miso glaze",
+      "vegetarian": true
+    }
+  ]
+}

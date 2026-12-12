@@ -1,0 +1,17 @@
+{
+  "dish": "Silken tofu with rice and peas in oyster sauce",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 73,
+      "date": "2023-04-10",
+      "photo": "20230410_silken tofu with rice & peas in oyster sauce.jpg",
+      "main": [],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "includeInAlbum": false,
+      "catalogNote": "DUPLICATE, REMOVE"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "dish": "Clay pot vegetables with daikon",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 90,
+      "date": "2025-08-25",
+      "photo": "20250825_clay pot veg w daikon.jpg",
+      "main": [
+        "Daikon",
+        "clay pot vegetable"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": "Confirm other clay pot ingredients."
+    }
+  ]
+}

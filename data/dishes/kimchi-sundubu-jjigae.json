@@ -1,0 +1,20 @@
+{
+  "dish": "Kimchi sundubu jjigae",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 5,
+      "date": "2020-01-14",
+      "photo": "20200114_kimchi sundubu jigae.jpg",
+      "main": [
+        "Kimchi",
+        "silken tofu",
+        "shiitake mushrooms"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "displayTitle": "Tofu and kimchi sundubu jjigae"
+    }
+  ]
+}

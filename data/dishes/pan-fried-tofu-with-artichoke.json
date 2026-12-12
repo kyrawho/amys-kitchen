@@ -1,0 +1,20 @@
+{
+  "dish": "Pan-fried tofu with artichoke",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 41,
+      "date": "2021-03-25",
+      "photo": "20210325_pan fired tofu with artichoke.jpg",
+      "main": [
+        "Tofu",
+        "artichoke"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "displayTitle": "Tofu with artichoke",
+      "vegetarian": true
+    }
+  ]
+}

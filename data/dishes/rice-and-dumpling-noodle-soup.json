@@ -1,0 +1,21 @@
+{
+  "dish": "Rice and dumpling noodle soup",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 50,
+      "date": "2022-01-26",
+      "photo": "20220126_rice & dumpling noodle soup.jpg",
+      "main": [
+        "Rice noodles",
+        "dumplings",
+        "choy"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "scallions"
+      ],
+      "confirm": "Confirm noodle and dumpling types."
+    }
+  ]
+}

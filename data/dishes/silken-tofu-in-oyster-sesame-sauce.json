@@ -1,0 +1,23 @@
+{
+  "dish": "Silken tofu in oyster sesame sauce",
+  "salad": false,
+  "observations": [
+    {
+      "photoNumber": 26,
+      "date": "2020-10-23",
+      "photo": "20201023_silken tofu with vegs in oyster sesame sauce.jpg",
+      "main": [
+        "Silken tofu",
+        "peas",
+        "carrots",
+        "corn"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "oyster sauce"
+      ],
+      "confirm": null,
+      "displayTitle": "Silken tofu in oyster sesame sauce"
+    }
+  ]
+}
