@@ -16,7 +16,7 @@ The app needs Python 3 and a modern browser. On macOS it creates smaller display
 
 ## Edit site copy
 
-All shared website wording lives in [data/copy.json](data/copy.json), including the homepage, About page, navigation, button labels, and shopping messages. Edit the text between quotes and keep placeholders such as `{count}` in any message that needs them. Individual dish names and notes are catalog records under `data/dishes`. Restart the local server after making edits.
+All shared website wording lives in [data/copy.json](data/copy.json), including the homepage, About page, navigation, button labels, and shopping messages. Edit the text between quotes and keep placeholders such as `{count}` in any message that needs them. Individual dish names and notes are catalog records under `data/dishes`. Restart the local server after making edits you want to preview on this Mac. To update the public site, open the same file on GitHub, click the pencil, and choose **Commit changes** on `main`. GitHub Pages applies the new wording on its next deployment.
 
 ## Edit the album
 
@@ -47,6 +47,6 @@ Choose a new or empty local output directory. The build contains only the app, g
 
 ## Update the public website
 
-GitHub Pages for this project uses **main / (root)**. The files at the repository root are the generated website. Edit site wording in `data/copy.json`, then refresh those generated files with the `--pages` option in `kitchen.py` before committing. The public export uses Pillow when making new photo copies. It resizes and orients the visible photos and leaves camera metadata out of the copies. A clone can reuse the published photo copies. Keep the full-size JPGs and workbook on this Mac.
+GitHub Pages uses **main / (root)**. It renders the public pages and browser messages from `data/copy.json` automatically. The public subpages use `/about/`, `/album/`, and `/list/`. For changes to the meal catalog, photos, or app assets, refresh the generated assets with the `--pages` option in `kitchen.py` before committing. The public export uses Pillow when making new photo copies. It resizes and orients the visible photos and leaves camera metadata out of the copies. A clone can reuse the published photo copies. Keep the full-size JPGs and workbook on this Mac.
 
 In GitHub Desktop, review the changes, click **Commit to main**, then **Push origin**. Pages publishes the updated site after the push. [GitHub Pages publishing source](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)

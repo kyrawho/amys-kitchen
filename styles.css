@@ -37,6 +37,7 @@ img { display: block; width: 100%; }
 .masthead-inner { display: flex; align-items: center; justify-content: space-between; gap: 8px 24px; min-height: 76px; }
 .brand { font: 600 clamp(1.35rem, 4vw, 1.9rem)/1 var(--serif); letter-spacing: -.045em; text-decoration: none; }
 .brand span { color: var(--accent); margin-left: 2px; }
+.masthead-toggle { display: none; }
 .masthead nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0 clamp(12px, 3vw, 32px); margin-left: auto; }
 .masthead nav a, .footer a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; font-size: .88rem; font-weight: 650; }
 .masthead nav a:hover, .footer a:hover { text-decoration: underline; text-underline-offset: 4px; }
@@ -215,6 +216,38 @@ button.chosen-title:hover { text-decoration: underline; text-underline-offset: 3
 @media (max-width: 720px) {
   .shell { width: calc(100% - 32px); }
   .masthead-inner { flex-wrap: wrap; min-height: 62px; }
+  .masthead-toggle {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 1px solid var(--rule);
+    border-radius: 5px;
+    background: var(--card);
+    cursor: pointer;
+  }
+  .masthead-toggle[aria-expanded="true"] { color: var(--card); background: var(--plum); border-color: var(--plum); }
+  .masthead-toggle-icon {
+    width: 19px;
+    height: 14px;
+    border-block: 2px solid currentColor;
+    background: linear-gradient(currentColor, currentColor) center / 100% 2px no-repeat;
+  }
+  .masthead-toggle:not([hidden]) + nav {
+    position: absolute;
+    top: 100%;
+    right: 16px;
+    display: grid;
+    justify-content: stretch;
+    min-width: min(13rem, calc(100vw - 32px));
+    padding: 5px 12px;
+    border: 1px solid var(--rule);
+    border-radius: 5px;
+    background: var(--card);
+    box-shadow: 0 6px 16px #39241f21;
+  }
+  .masthead-toggle[aria-expanded="false"]:not([hidden]) + nav { display: none; }
   .backstory { grid-template-columns: 1fr; }
   .list-layout { grid-template-columns: 1fr; }
   .hero { margin-top: 17px; grid-template-columns: 1fr; padding: 18px; }
@@ -228,8 +261,8 @@ button.chosen-title:hover { text-decoration: underline; text-underline-offset: 3
   .detail-photo img { max-height: 250px; object-fit: contain; }
 }
 @media (max-width: 435px) {
-  .masthead-inner { gap: 0; padding-top: 12px; }
-  .masthead nav { flex-basis: 100%; }
+  .masthead-inner { gap: 0; }
+  .masthead-toggle[hidden] + nav { flex-basis: 100%; }
 }
 @media (max-width: 350px) {
   .meal-grid { grid-template-columns: minmax(0, 1fr); }

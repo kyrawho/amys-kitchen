@@ -4,19 +4,30 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f1e7">
-  <title>{{site.name}}</title>
-  <link rel="stylesheet" href="./styles.css">
-  <script type="module" src="./app.js"></script>
+  <title>{{ site.data.copy.site.name | escape }}</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ site.data.copy.site.name | escape }}">
+  <meta property="og:description" content="{{ site.data.copy.home.intro | escape }}">
+  <meta property="og:image" content="{{ site.data.copy.site.shareImageUrl | escape }}">
+  <meta property="og:image:alt" content="{{ site.data.copy.site.shareImageAlt | escape }}">
+  <link rel="icon" type="image/png" sizes="180x180" href="{{ '/favicon.png' | relative_url }}">
+  <link rel="apple-touch-icon" sizes="180x180" href="{{ '/favicon.png' | relative_url }}">
+  <script src="{{ '/navigation.js' | relative_url }}" defer></script>
+  <link rel="stylesheet" href="{{ '/styles.css' | relative_url }}">
+  <script type="module" src="{{ '/app.js' | relative_url }}"></script>
 </head>
 <body data-page="home">
-  <a class="skip-link" href="#main">{{site.skipContent}}</a>
+  <a class="skip-link" href="#main">{{ site.data.copy.site.skipContent | escape }}</a>
   <header class="masthead">
     <div class="shell masthead-inner">
-      <a class="brand" href="./" aria-current="page">{{site.name}}<span aria-hidden="true">.</span></a>
-      <nav aria-label="{{site.navLabel}}">
-        <a href="./about.html">{{site.about}}</a>
-        <a href="./album.html">{{site.album}}</a>
-        <a href="./list.html">{{site.generator}}</a>
+      <a class="brand" href="{{ '/' | relative_url }}" aria-current="page">{{ site.data.copy.site.name | escape }}<span aria-hidden="true">.</span></a>
+      <button class="masthead-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="{{ site.data.copy.site.menu | escape }}" hidden>
+        <span class="masthead-toggle-icon" aria-hidden="true"></span>
+      </button>
+      <nav id="main-nav" aria-label="{{ site.data.copy.site.navLabel | escape }}">
+        <a href="{{ '/about/' | relative_url }}">{{ site.data.copy.site.about | escape }}</a>
+        <a href="{{ '/album/' | relative_url }}">{{ site.data.copy.site.album | escape }}</a>
+        <a href="{{ '/list/' | relative_url }}">{{ site.data.copy.site.generator | escape }}</a>
       </nav>
     </div>
   </header>
@@ -24,10 +35,10 @@
   <main class="shell" id="main">
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="kicker">{{home.kicker}}</p>
-        <h1 id="hero-title">{{home.heading}}</h1>
-        <p class="hero-note">{{home.intro}}</p>
-        <a href="./album.html" class="button hero-link">{{home.albumButton}} <span aria-hidden="true">↗</span></a>
+        <p class="kicker">{{ site.data.copy.home.kicker | escape }}</p>
+        <h1 id="hero-title">{{ site.data.copy.home.heading | escape }}</h1>
+        <p class="hero-note">{{ site.data.copy.home.intro | escape }}</p>
+        <a href="{{ '/album/' | relative_url }}" class="button hero-link">{{ site.data.copy.home.albumButton | escape }} <span aria-hidden="true">↗</span></a>
       </div>
       <figure class="hero-photo" id="hero-photo" hidden>
         <img id="cover-image" alt="" fetchpriority="high">
@@ -35,6 +46,6 @@
       </figure>
     </section>
   </main>
-  <footer class="shell footer"><a href="./">{{site.name}}</a></footer>
+  <footer class="shell footer"><a href="{{ '/' | relative_url }}">{{ site.data.copy.site.name | escape }}</a></footer>
 </body>
 </html>

@@ -2,6 +2,9 @@
   "site": {
     "name": "Amy’s Kitchen",
     "navLabel": "Main",
+    "menu": "Menu",
+    "shareImageUrl": "https://kyrawho.github.io/amys-kitchen/photos/13.jpg",
+    "shareImageAlt": "Kani California rolls",
     "about": "About",
     "album": "Meal Album",
     "generator": "List Generator",

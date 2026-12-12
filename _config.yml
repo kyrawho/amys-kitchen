@@ -1,4 +1,8 @@
-# GitHub Pages serves the generated site at the root of main.
+# GitHub Pages renders the public site from main / (root).
+data_dir: data
+theme: null
+plugins:
+  - jekyll-redirect-from
 exclude:
   - data
   - site
@@ -7,3 +11,4 @@ exclude:
   - outputs
   - dist
   - "*.xlsx"
+  - "20??????_*.jpg"

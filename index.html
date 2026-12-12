@@ -1,40 +1,4 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f1e7">
-  <title>Amy’s Kitchen</title>
-  <link rel="stylesheet" href="./styles.css">
-  <script type="module" src="./app.js"></script>
-</head>
-<body data-page="home">
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="masthead">
-    <div class="shell masthead-inner">
-      <a class="brand" href="./" aria-current="page">Amy’s Kitchen<span aria-hidden="true">.</span></a>
-      <nav aria-label="Main">
-        <a href="./about.html">About</a>
-        <a href="./album.html">Meal Album</a>
-        <a href="./list.html">List Generator</a>
-      </nav>
-    </div>
-  </header>
-
-  <main class="shell" id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="kicker">Dinner memories</p>
-        <h1 id="hero-title">A time capsule spanning six years of Asian meals.</h1>
-        <p class="hero-note">A collection of meals from 2020-2026, highlighting healthy cooking and vegetarian-forward cuisine.</p>
-        <a href="./album.html" class="button hero-link">Browse the meal album <span aria-hidden="true">↗</span></a>
-      </div>
-      <figure class="hero-photo" id="hero-photo" hidden>
-        <img id="cover-image" alt="" fetchpriority="high">
-        <figcaption><span id="cover-dish"></span><time id="cover-date"></time></figcaption>
-      </figure>
-    </section>
-  </main>
-  <footer class="shell footer"><a href="./">Amy’s Kitchen</a></footer>
-</body>
-</html>
+---
+layout: none
+---
+{% include_relative site/index.html %}

@@ -21,14 +21,19 @@ def read_json(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def render_page(source, copy):
+def render_page(source, copy, relative_root):
+    # Local previews need only the two Liquid filters used by the HTML templates.
     def substitute(match):
+        path, key = match.groups()
+        if path is not None:
+            return relative_root + path
         value = copy
-        for key in match.group(1).split("."):
-            value = value[key]
+        for part in key.split("."):
+            value = value[part]
         return escape(value)
 
-    return re.sub(r"{{([\w.]+)}}", substitute, source)
+    pattern = r"{{ (?:'/([^']*)' \| relative_url|site\.data\.copy\.([\w.]+) \| escape) }}"
+    return re.sub(pattern, substitute, source)
 
 
 def write_photo(source, target, sips, for_pages):
@@ -56,7 +61,6 @@ def build(destination, for_pages=False):
         raise ValueError(f"Choose a new or empty output directory: {destination}")
 
     kitchen = read_json(ROOT / "data" / "kitchen.json")
-    copy = read_json(ROOT / "data" / "copy.json")
     entries = []
     photos = {}
     for path in sorted((ROOT / "data" / "dishes").glob("*.json")):
@@ -88,9 +92,21 @@ def build(destination, for_pages=False):
                 "image": f"photos/{number}.jpg",
             })
 
-    shutil.copytree(ROOT / "site", destination, dirs_exist_ok=True)
-    for page in destination.glob("*.html"):
-        page.write_text(render_page(page.read_text(encoding="utf-8"), copy), encoding="utf-8")
+    destination.mkdir(parents=True, exist_ok=True)
+    for asset in ("app.js", "styles.css", "navigation.js", "favicon.png"):
+        shutil.copyfile(ROOT / "site" / asset, destination / asset)
+    if not for_pages:
+        copy = read_json(ROOT / "data" / "copy.json")
+        (destination / "copy.json").write_text(
+            json.dumps(copy, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+        )
+        for template in (ROOT / "site").glob("*.html"):
+            home = template.stem == "index"
+            folder = destination if home else destination / template.stem
+            folder.mkdir(exist_ok=True)
+            relative_root = "./" if home else "../"
+            html = render_page(template.read_text(encoding="utf-8"), copy, relative_root)
+            (folder / "index.html").write_text(html, encoding="utf-8")
     (destination / "photos").mkdir()
     sips = shutil.which("sips")
     for number, (source, is_original) in photos.items():
@@ -102,7 +118,7 @@ def build(destination, for_pages=False):
 
     entries.sort(key=lambda entry: entry["photoNumber"])
     (destination / "catalog.json").write_text(
-        json.dumps({"copy": copy, "kitchen": kitchen, "entries": entries}, ensure_ascii=False, indent=2) + "\n",
+        json.dumps({"kitchen": kitchen, "entries": entries}, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
 
@@ -123,6 +139,15 @@ def export_pages():
 
 
 class LocalHandler(SimpleHTTPRequestHandler):
+    def do_GET(self):
+        page, separator, query = self.path.partition("?")
+        if page in {"/about.html", "/album.html", "/list.html"}:
+            self.send_response(301)
+            self.send_header("Location", page.removesuffix(".html") + "/" + separator + query)
+            self.end_headers()
+            return
+        super().do_GET()
+
     def list_directory(self, path):
         self.send_error(404)
 

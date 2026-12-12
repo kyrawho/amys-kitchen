@@ -4,6 +4,7 @@ const name = value => value.trim().toLowerCase()
 const alphabetical = (a, b) => a.localeCompare(b, 'en')
 const titleOf = entry => entry.displayTitle ?? entry.dish
 const shoppingKey = 'amys-kitchen.shopping.v1'
+const siteRoot = new URL('./', import.meta.url)
 let copy
 
 function format(template, values) {
@@ -35,7 +36,7 @@ function dateLabel(element, date) {
 
 function mealImage(element, entry) {
   element.alt = format(copy.site.photoAlt, { dish: titleOf(entry) })
-  element.src = entry.image
+  element.src = new URL(entry.image, siteRoot)
 }
 
 function checkbox(label, value) {
@@ -219,7 +220,7 @@ function setupMealViews(rules) {
     const status = node('p', '', 'shopping-status')
     status.setAttribute('role', 'status')
     const openList = node('a', copy.meal.viewShopping, 'shopping-link')
-    openList.href = './list.html#shopping-list'
+    openList.href = new URL('list/#shopping-list', siteRoot)
     openList.hidden = true
     openList.addEventListener('click', () => {
       const shoppingList = byId('shopping-list')
@@ -509,14 +510,16 @@ function setupGenerator(entries, rules, { renderMeals, showMeal }) {
 
 const page = document.body.dataset.page
 if (page === 'home' && location.hash === '#album') {
-  location.replace('./album.html')
+  location.replace(new URL('album/', siteRoot))
 } else {
   try {
-    const response = await fetch('./catalog.json')
-    if (!response.ok) throw new Error(`Catalog request returned ${response.status}`)
-    const catalog = await response.json()
-    copy = catalog.copy
-    const { kitchen, entries } = catalog
+    const [catalogResponse, copyResponse] = await Promise.all([
+      fetch(new URL('catalog.json', siteRoot)),
+      fetch(new URL('copy.json', siteRoot)),
+    ])
+    if (!catalogResponse.ok || !copyResponse.ok) throw new Error('Could not load website data')
+    const { kitchen, entries } = await catalogResponse.json()
+    copy = await copyResponse.json()
     if (page === 'home') {
       setupHome(entries)
     } else {

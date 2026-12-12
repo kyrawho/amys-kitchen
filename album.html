@@ -1,40 +1,6 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f1e7">
-  <title>Meal Album · Amy’s Kitchen</title>
-  <link rel="stylesheet" href="./styles.css">
-  <script type="module" src="./app.js"></script>
-</head>
-<body data-page="album">
-  <a class="skip-link" href="#album">Skip to the meal album</a>
-  <header class="masthead">
-    <div class="shell masthead-inner">
-      <a class="brand" href="./">Amy’s Kitchen<span aria-hidden="true">.</span></a>
-      <nav aria-label="Main">
-        <a href="./about.html">About</a>
-        <a href="./album.html" aria-current="page">Meal Album</a>
-        <a href="./list.html">List Generator</a>
-      </nav>
-    </div>
-  </header>
-
-  <main class="shell album" id="album">
-    <div class="page-intro album-heading">
-      <div>
-        <h1>Meal album</h1>
-        <p>Family dinners, dated from the original photos.</p>
-      </div>
-      <p id="result-count" data-load-error="The album couldn’t load. Restart the local server and reload this page." role="status" aria-atomic="true">Loading the album…</p>
-    </div>
-    <div class="album-filters">
-      <nav class="chapter-nav" id="chapters" aria-label="Browse by year"></nav>
-    </div>
-    <div id="catalog" class="meal-grid"></div>
-    <noscript><p>Enable JavaScript to browse the local album.</p></noscript>
-  </main>
-  <footer class="shell footer"><a href="./">Amy’s Kitchen</a></footer>
-</body>
-</html>
+---
+layout: none
+permalink: /album/
+redirect_from: /album.html
+---
+{% include_relative site/album.html %}
