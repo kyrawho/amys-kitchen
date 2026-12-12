@@ -36,7 +36,7 @@
   },
   "generator": {
     "skip": "Skip to the list generator",
-    "heading": "List generator",
+    "heading": "List Generator",
     "intro": "Find meals with the ingredients you want to buy, then add ingredients from a dish.",
     "chooseIngredients": "Choose ingredients",
     "clear": "Clear selections",
