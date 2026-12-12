@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f1e7">
+  <title>List Generator · Amy’s Kitchen</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body data-page="list">
+  <a class="skip-link" href="#main">Skip to the list generator</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="./">Amy’s Kitchen<span aria-hidden="true">.</span></a>
+      <nav aria-label="Main">
+        <a href="./about.html">About</a>
+        <a href="./album.html">Meal Album</a>
+        <a href="./list.html" aria-current="page">List Generator</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell album" id="main">
+    <div class="page-intro">
+      <h1>List generator</h1>
+      <p>Find meals with the ingredients you want to buy, then add ingredients from a dish.</p>
+    </div>
+    <div class="list-layout">
+      <section class="ingredient-panel" aria-labelledby="ingredients-title">
+        <h2 id="ingredients-title">Choose ingredients</h2>
+        <div id="ingredient-pickers"></div>
+        <button type="button" class="clear" id="clear-ingredients" hidden>Clear selections</button>
+        <p id="picker-error" data-load-error="The album couldn’t load. Restart the local server and reload this page." role="status"></p>
+      </section>
+      <div class="meal-plan">
+        <section class="chosen-dishes" id="chosen-dishes" tabindex="-1" aria-labelledby="chosen-title">
+          <h2 id="chosen-title">Chosen dishes</h2>
+          <p id="chosen-empty">The meals you add will appear here.</p>
+          <ul id="chosen-list" class="chosen-list"></ul>
+        </section>
+        <section class="grocery-list shopping" id="shopping-list" tabindex="-1" aria-labelledby="grocery-title">
+          <h2 id="grocery-title">Shopping list</h2>
+          <p id="list-count" role="status" aria-atomic="true">Add ingredients from a dish to start your list.</p>
+          <div id="groceries"></div>
+          <p id="shopping-error" role="status"></p>
+        </section>
+      </div>
+    </div>
+    <section id="related-meals" class="related-meals" aria-labelledby="related-title" hidden>
+      <div class="album-heading">
+        <div>
+          <h2 id="related-title">Meals from the album</h2>
+          <p>These meals use all your picks in the main dish.</p>
+        </div>
+        <p id="result-count" role="status" aria-atomic="true"></p>
+      </div>
+      <div id="catalog" class="meal-grid"></div>
+    </section>
+    <noscript><p>Enable JavaScript to make a shopping list.</p></noscript>
+  </main>
+  <footer class="shell footer"><a href="./">Amy’s Kitchen</a></footer>
+</body>
+</html>

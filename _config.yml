@@ -1,0 +1,9 @@
+# GitHub Pages serves the generated site at the root of main.
+exclude:
+  - data
+  - site
+  - kitchen.py
+  - README.md
+  - outputs
+  - dist
+  - "*.xlsx"

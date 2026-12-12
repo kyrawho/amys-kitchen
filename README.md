@@ -45,8 +45,8 @@ Choose a new or empty local output directory. The build contains only the app, g
 3. If GitHub Desktop says the folder is not a repository yet, click **create a repository here** and then **Create Repository**. Leave the optional README, Git ignore, and license settings alone. Check that the location shown ends in a single `amys-kitchen` folder.
 4. If files appear under **Changes**, use **Add Amy’s Kitchen** as the summary and click **Commit to main**. Click **Publish repository**, leave **Keep this code private** checked, then click **Publish Repository** again.
 
-The source uploads with the family photos, workbook, generated site, and previews excluded. A fresh copy needs the photos added locally before the album can open.
+## Update the public website
 
-If you want the photos in the private repository, open [.gitignore](.gitignore) in a text editor and delete the line that reads `/*.jpg`. The photos will then appear in **Changes** in GitHub Desktop. Review the list, commit the photos, and click **Push origin**.
+GitHub Pages for this project uses **main / (root)**. The files at the repository root are the generated website. Edit site wording in `data/copy.json`, then refresh those generated files with the `--pages` option in `kitchen.py` before committing. The public export uses Pillow when making new photo copies. It resizes and orients the visible photos and leaves camera metadata out of the copies. A clone can reuse the published photo copies. Keep the full-size JPGs and workbook on this Mac.
 
-A private repository stores the project files. Website hosting is a separate step. [GitHub Desktop’s publishing guide](https://docs.github.com/en/desktop/overview/creating-your-first-repository-using-github-desktop#part-4-publishing-your-repository-to-github)
+In GitHub Desktop, review the changes, click **Commit to main**, then **Push origin**. Pages publishes the updated site after the push. [GitHub Pages publishing source](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)

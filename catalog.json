@@ -1,0 +1,1384 @@
+{
+  "copy": {
+    "site": {
+      "name": "Amy’s Kitchen",
+      "navLabel": "Main",
+      "about": "About",
+      "album": "Meal Album",
+      "generator": "List Generator",
+      "skipContent": "Skip to content",
+      "loadError": "The album couldn’t load. Restart the local server and reload this page.",
+      "photoAlt": "Family photo of {dish}",
+      "mealCount": {
+        "one": "{count} meal",
+        "many": "{count} meals"
+      }
+    },
+    "home": {
+      "kicker": "Dinner memories",
+      "heading": "A time capsule spanning six years of Asian meals.",
+      "intro": "A collection of meals from 2020-2026, highlighting healthy cooking and vegetarian-forward cuisine.",
+      "albumButton": "Browse the meal album"
+    },
+    "about": {
+      "heading": "From the camera roll",
+      "story": "Our oldest photos go back to 2018. When COVID kept us home in 2020, the kitchen became a place to try things out. There was hot pot, a bowl of Yeh Yeh’s bok choy rice, and plenty of dinners worth remembering.",
+      "howToUse": "We gathered the photos and their dates in one place so we could find those meals again. Start in the album when you remember a dish, or start with what you’d like to buy and see what we’ve made with it before.",
+      "albumLink": "Explore the meal album",
+      "generatorLink": "Make a shopping list"
+    },
+    "album": {
+      "skip": "Skip to the meal album",
+      "heading": "Meal album",
+      "intro": "Family dinners, dated from the original photos.",
+      "loading": "Loading the album…",
+      "browseLabel": "Browse by year",
+      "allDates": "All dates",
+      "noMatches": "No meals match this selection.",
+      "empty": "There are no photos in the album yet.",
+      "noScript": "Enable JavaScript to browse the local album."
+    },
+    "generator": {
+      "skip": "Skip to the list generator",
+      "heading": "List generator",
+      "intro": "Find meals with the ingredients you want to buy, then add ingredients from a dish.",
+      "chooseIngredients": "Choose ingredients",
+      "clear": "Clear selections",
+      "relatedHeading": "Meals from the album",
+      "relatedIntro": "These meals use all your picks in the main dish.",
+      "noOptions": "No options in the catalog yet.",
+      "noMatches": "No meal uses all these picks. Try removing a selection.",
+      "noScript": "Enable JavaScript to make a shopping list.",
+      "proteinOptions": {
+        "fish": "fish",
+        "other": "other",
+        "beans": "beans",
+        "no-protein": "no protein"
+      }
+    },
+    "meal": {
+      "view": "View meal",
+      "viewLabel": "View meal: {dish}, {date}",
+      "close": "Close",
+      "fromAlbum": "From the family album",
+      "vegetarian": "Vegetarian",
+      "vegetarianNote": "Based on the recorded ingredients.",
+      "mainIngredients": "Main ingredients",
+      "missingIngredients": "The main ingredients are still to be confirmed.",
+      "picturedWith": "Pictured with {sides}.",
+      "catalogNote": "Catalog note — {note}",
+      "plan": "Plan what to buy",
+      "saladNote": "This salad is a meal on its own.",
+      "side": "Vegetable side",
+      "chooseSide": "Choose a vegetable (optional)",
+      "addIns": "Optional add-ins and garnishes",
+      "add": "Add ingredients to shopping list",
+      "preview": "Preview ingredients",
+      "previewNote": "Protein and vegetables from the ingredients recorded so far.",
+      "viewShopping": "View shopping list ↗",
+      "nothingToAdd": "There are no shopping ingredients to add from this meal.",
+      "added": {
+        "one": "Added {count} ingredient.",
+        "many": "Added {count} ingredients."
+      },
+      "alreadyAdded": "This dish is saved and its ingredients are on your shopping list.",
+      "dishOnly": "Dish saved. There are no shopping ingredients to add from this meal."
+    },
+    "cart": {
+      "heading": "Chosen dishes",
+      "empty": "The meals you add will appear here.",
+      "side": "Side: {side}",
+      "addIns": "Add-ins: {ingredients}",
+      "removeLabel": "Remove {dish} from chosen dishes"
+    },
+    "shopping": {
+      "heading": "Shopping list",
+      "empty": "Add ingredients from a dish to start your list.",
+      "remove": "Remove",
+      "removeLabel": "Remove {ingredient} from shopping list",
+      "saveError": "The shopping list couldn’t save in this browser.",
+      "itemCount": {
+        "one": "{count} item",
+        "many": "{count} items"
+      },
+      "categories": {
+        "protein": "Protein",
+        "vegetables": "Vegetables"
+      }
+    }
+  },
+  "kitchen": {
+    "vegetableSides": [
+      "bok choy",
+      "broccoli",
+      "chinese broccoli",
+      "napa cabbage",
+      "ong choy",
+      "salad",
+      "spinach",
+      "sugar snap peas",
+      "watercress",
+      "yu choy"
+    ],
+    "vegetablePickerExclusions": [
+      "avocado",
+      "butter lettuce",
+      "choy",
+      "onions",
+      "salad",
+      "scallions"
+    ],
+    "staples": [
+      "rice",
+      "sushi rice"
+    ],
+    "ingredientAliases": {
+      "bean curd": "tofu",
+      "bell peppers": "bell pepper",
+      "chinese eggplant": "eggplant",
+      "daikon radish": "daikon",
+      "dried tofu": "tofu",
+      "firm tofu": "tofu",
+      "fresh head on shrimp": "shrimp",
+      "fried tofu pockets": "tofu",
+      "frozen peas": "peas",
+      "ground beef": "beef",
+      "ground pork": "pork",
+      "marinated tofu": "tofu",
+      "mushroom": "mushrooms",
+      "plant-based beef strips": "plant-based beef",
+      "plant-based ground beef": "plant-based beef",
+      "red onion": "onions",
+      "red onions": "onions",
+      "shredded carrots": "carrots",
+      "silken tofu": "tofu",
+      "sliced beef": "beef",
+      "soft tofu": "tofu",
+      "tea egg": "eggs"
+    },
+    "shoppingCategories": {
+      "protein": [
+        "beef",
+        "black cod",
+        "branzino",
+        "chicken",
+        "chickpeas",
+        "clams",
+        "edamame",
+        "eggs",
+        "fish fillet",
+        "kani",
+        "plant-based beef",
+        "pork",
+        "salmon",
+        "sea bass",
+        "shrimp",
+        "tofu"
+      ],
+      "vegetables": [
+        "artichoke",
+        "avocado",
+        "bamboo shoots",
+        "basil",
+        "bean sprouts",
+        "bell pepper",
+        "bitter melon",
+        "bok choy",
+        "broad beans",
+        "butter lettuce",
+        "carrots",
+        "cauliflower",
+        "celery",
+        "chinese broccoli",
+        "chinese chives",
+        "choy",
+        "cilantro",
+        "corn",
+        "cucumber",
+        "daikon",
+        "dried chilies",
+        "eggplant",
+        "frozen vegetables",
+        "lettuce",
+        "lily root",
+        "lily shoots",
+        "mushrooms",
+        "napa cabbage",
+        "ong choy",
+        "onions",
+        "peas",
+        "red pepper",
+        "salad",
+        "scallions",
+        "shiitake mushrooms",
+        "tomatoes",
+        "watercress",
+        "wood ear mushrooms",
+        "yu choy"
+      ]
+    },
+    "proteinPickerGroups": {
+      "fish": [
+        "black cod",
+        "branzino",
+        "fish fillet",
+        "salmon",
+        "sea bass"
+      ],
+      "other": [
+        "eggs",
+        "kani",
+        "clams"
+      ],
+      "beans": [
+        "chickpeas",
+        "edamame"
+      ]
+    }
+  },
+  "entries": [
+    {
+      "photoNumber": 1,
+      "date": "2018-12-06",
+      "main": [
+        "Wontons",
+        "noodles"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "Cilantro"
+      ],
+      "confirm": null,
+      "dish": "Wonton noodle soup",
+      "salad": false,
+      "image": "photos/1.jpg"
+    },
+    {
+      "photoNumber": 2,
+      "date": "2019-01-29",
+      "main": [
+        "Chicken",
+        "peas",
+        "carrots",
+        "corn"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "dish": "Chicken stir-fry with vegetables",
+      "salad": false,
+      "image": "photos/2.jpg"
+    },
+    {
+      "photoNumber": 3,
+      "date": "2019-06-11",
+      "main": [
+        "Shrimp",
+        "rice vermicelli",
+        "bean sprouts",
+        "shredded carrots",
+        "lettuce"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "dish": "Shrimp rice vermicelli salad",
+      "salad": true,
+      "image": "photos/3.jpg"
+    },
+    {
+      "photoNumber": 4,
+      "date": "2019-11-08",
+      "main": [
+        "Shrimp",
+        "eggs",
+        "rice"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "peanuts"
+      ],
+      "confirm": null,
+      "dish": "Shrimp and eggs over rice",
+      "salad": false,
+      "image": "photos/4.jpg"
+    },
+    {
+      "photoNumber": 5,
+      "date": "2020-01-14",
+      "main": [
+        "Kimchi",
+        "silken tofu",
+        "shiitake mushrooms"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "displayTitle": "Tofu and kimchi sundubu jjigae",
+      "dish": "Kimchi sundubu jjigae",
+      "salad": false,
+      "image": "photos/5.jpg"
+    },
+    {
+      "photoNumber": 6,
+      "date": "2020-03-02",
+      "main": [
+        "Beef",
+        "lo mein noodles"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "scallions"
+      ],
+      "confirm": null,
+      "dish": "Beef lo mein",
+      "salad": false,
+      "image": "photos/6.jpg"
+    },
+    {
+      "photoNumber": 7,
+      "date": "2020-04-12",
+      "main": [
+        "Bok choy",
+        "rice"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "displayTitle": "Yeh Yeh’s bok choy rice",
+      "vegetarian": true,
+      "dish": "Yeh Yeh's bok choy rice",
+      "salad": false,
+      "image": "photos/7.jpg"
+    },
+    {
+      "photoNumber": 8,
+      "date": "2020-04-27",
+      "main": [
+        "Napa cabbage",
+        "choy",
+        "tofu"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "fishballs",
+        "sliced beef"
+      ],
+      "confirm": "Confirm hot pot ingredients and accompaniments.",
+      "displayTitle": "Tofu hot pot",
+      "dish": "Hot pot",
+      "salad": false,
+      "image": "photos/8.jpg"
+    },
+    {
+      "photoNumber": 9,
+      "date": "2020-05-04",
+      "main": [
+        "fresh head on Shrimp",
+        "rice noodles",
+        "lime"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "fishballs"
+      ],
+      "confirm": "Confirm other seafood.",
+      "dish": "Seafood rice noodle soup",
+      "salad": false,
+      "image": "photos/9.jpg"
+    },
+    {
+      "photoNumber": 10,
+      "date": "2020-05-05",
+      "main": [
+        "Chicken",
+        "spaghetti",
+        "butter lettuce",
+        "peanut sauce"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "peanut butter",
+        "scallions"
+      ],
+      "confirm": "Confirm side and filling.",
+      "dish": "Chicken and noodles in lettuce cups",
+      "salad": false,
+      "image": "photos/10.jpg"
+    },
+    {
+      "photoNumber": 11,
+      "date": "2020-05-15",
+      "main": [
+        "sliced Beef",
+        "rice noodles",
+        "bean sprouts",
+        "lime"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "red onions",
+        "cilantro"
+      ],
+      "confirm": null,
+      "dish": "Beef pho",
+      "salad": false,
+      "image": "photos/11.jpg"
+    },
+    {
+      "photoNumber": 12,
+      "date": "2020-05-21",
+      "main": [
+        "Chicken",
+        "tikka masala sauce",
+        "naan",
+        "cauliflower"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "naan"
+      ],
+      "confirm": "Confirm yellow side.",
+      "dish": "Chicken tikka masala",
+      "salad": false,
+      "image": "photos/12.jpg"
+    },
+    {
+      "photoNumber": 13,
+      "date": "2020-05-27",
+      "main": [
+        "Sushi rice",
+        "seaweed",
+        "avocado",
+        "kani",
+        "cucumber"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": "Confirm crab or imitation crab.",
+      "displayTitle": "Kani California rolls",
+      "dish": "California rolls",
+      "salad": false,
+      "image": "photos/13.jpg"
+    },
+    {
+      "photoNumber": 14,
+      "date": "2020-06-09",
+      "main": [
+        "Chicken",
+        "mushrooms",
+        "wood ear mushrooms"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "displayTitle": "Chicken with mushrooms and wood ear",
+      "dish": "Steamed chicken with mushrooms and wood ear",
+      "salad": false,
+      "image": "photos/14.jpg"
+    },
+    {
+      "photoNumber": 15,
+      "date": "2020-06-22",
+      "main": [
+        "Shrimp",
+        "lobster sauce"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "scallions"
+      ],
+      "confirm": "Confirm sauce ingredients.",
+      "dish": "Shrimp in lobster sauce",
+      "salad": false,
+      "image": "photos/15.jpg"
+    },
+    {
+      "photoNumber": 16,
+      "date": "2020-06-25",
+      "main": [
+        "Rice vermicelli",
+        "tofu",
+        "carrots",
+        "bean sprouts",
+        "daikon radish"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "cilantro",
+        "scallions"
+      ],
+      "confirm": null,
+      "displayTitle": "Tofu rice vermicelli salad",
+      "vegetarian": true,
+      "dish": "Rice vermicelli salad with tofu",
+      "salad": true,
+      "image": "photos/16.jpg"
+    },
+    {
+      "photoNumber": 17,
+      "date": "2020-06-30",
+      "main": [
+        "Tofu",
+        "frozen peas",
+        "carrots",
+        "silken tofu",
+        "mushroom"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "displayTitle": "Tofu with peas and carrots",
+      "vegetarian": true,
+      "dish": "Braised tofu with peas and carrots",
+      "salad": false,
+      "image": "photos/17.jpg"
+    },
+    {
+      "photoNumber": 18,
+      "date": "2020-07-02",
+      "main": [
+        "Ground beef",
+        "bell pepper",
+        "basil"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "dish": "Ground beef and vegetables over rice",
+      "salad": false,
+      "image": "photos/18.jpg"
+    },
+    {
+      "photoNumber": 21,
+      "date": "2020-09-11",
+      "main": [
+        "chinese eggplant"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "scallions",
+        "red pepper"
+      ],
+      "confirm": null,
+      "vegetarian": true,
+      "dish": "Eggplant in garlic sauce",
+      "salad": false,
+      "image": "photos/21.jpg"
+    },
+    {
+      "photoNumber": 23,
+      "date": "2020-09-16",
+      "main": [
+        "BCD tofu pack",
+        "mushrooms",
+        "clams",
+        "napa cabbage"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": "Confirm seafood types and broth.",
+      "dish": "Seafood sundubu jjigae",
+      "salad": false,
+      "image": "photos/23.jpg"
+    },
+    {
+      "photoNumber": 25,
+      "date": "2020-10-20",
+      "main": [
+        "Ground pork"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "brown sugar"
+      ],
+      "confirm": "Confirm green vegetable.",
+      "displayTitle": "Ground pork, caramelized over rice",
+      "dish": "Caramelized ground pork over rice",
+      "salad": false,
+      "image": "photos/25.jpg"
+    },
+    {
+      "photoNumber": 26,
+      "date": "2020-10-23",
+      "main": [
+        "Silken tofu",
+        "peas",
+        "carrots",
+        "corn"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "oyster sauce"
+      ],
+      "confirm": null,
+      "displayTitle": "Silken tofu in oyster sesame sauce",
+      "dish": "Silken tofu in oyster sesame sauce",
+      "salad": false,
+      "image": "photos/26.jpg"
+    },
+    {
+      "photoNumber": 28,
+      "date": "2020-11-03",
+      "main": [
+        "Ground beef",
+        "peas"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "dish": "Ground beef and peas over rice",
+      "salad": false,
+      "image": "photos/28.jpg"
+    },
+    {
+      "photoNumber": 29,
+      "date": "2020-11-05",
+      "main": [
+        "Salty cabbage",
+        "pork",
+        "noodles"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "cilantro"
+      ],
+      "confirm": null,
+      "displayTitle": "Pork and salted vegetable rice noodle soup",
+      "dish": "Salted vegetable and pork rice noodle soup",
+      "salad": false,
+      "image": "photos/29.jpg"
+    },
+    {
+      "photoNumber": 33,
+      "date": "2021-01-25",
+      "main": [
+        "Chicken",
+        "sweet and sour sauce",
+        "bell peppers"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "displayTitle": "Chicken in sweet and sour sauce",
+      "dish": "Sweet and sour chicken",
+      "salad": false,
+      "image": "photos/33.jpg"
+    },
+    {
+      "photoNumber": 34,
+      "date": "2021-01-28",
+      "main": [
+        "Noodles",
+        "bean sprouts"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "scallions"
+      ],
+      "confirm": null,
+      "dish": "Pan-fried noodles",
+      "salad": false,
+      "image": "photos/34.jpg"
+    },
+    {
+      "photoNumber": 35,
+      "date": "2021-01-29",
+      "main": [
+        "Noodles",
+        "sliced beef"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "cilantro"
+      ],
+      "confirm": "Confirm meat and broth.",
+      "displayTitle": "Beef noodle soup",
+      "dish": "Noodle soup with sliced meat",
+      "salad": false,
+      "image": "photos/35.jpg"
+    },
+    {
+      "photoNumber": 36,
+      "date": "2021-02-03",
+      "main": [
+        "Fish fillet"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "black bean sauce",
+        "scallions"
+      ],
+      "confirm": null,
+      "displayTitle": "Fish fillet in black bean sauce",
+      "dish": "Steamed fish fillet in black bean sauce",
+      "salad": false,
+      "image": "photos/36.jpg"
+    },
+    {
+      "photoNumber": 39,
+      "date": "2021-02-26",
+      "main": [
+        "Shrimp",
+        "Sichuan oil",
+        "scallions",
+        "dried chilies"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": "Confirm green beans.",
+      "dish": "Shrimp in Sichuan oil and scallion sauce",
+      "salad": false,
+      "image": "photos/39.jpg"
+    },
+    {
+      "photoNumber": 41,
+      "date": "2021-03-25",
+      "main": [
+        "Tofu",
+        "artichoke"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "displayTitle": "Tofu with artichoke",
+      "vegetarian": true,
+      "dish": "Pan-fried tofu with artichoke",
+      "salad": false,
+      "image": "photos/41.jpg"
+    },
+    {
+      "photoNumber": 45,
+      "date": "2021-04-26",
+      "main": [
+        "tofu"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "scallions",
+        "tea egg"
+      ],
+      "confirm": "Confirm sauce and whether it contains meat.",
+      "displayTitle": "Tofu in mapo sauce, Hu style",
+      "dish": "Mapo Tofu \"Hu Style\"",
+      "salad": false,
+      "image": "photos/45.jpg"
+    },
+    {
+      "photoNumber": 46,
+      "date": "2021-06-01",
+      "main": [
+        "Salmon"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "sushi rice",
+        "seaweed"
+      ],
+      "confirm": null,
+      "dish": "Salmon with onigiri",
+      "salad": false,
+      "image": "photos/46.jpg"
+    },
+    {
+      "photoNumber": 48,
+      "date": "2021-12-06",
+      "main": [
+        "Japanese curry cubes",
+        "potatoes",
+        "carrots"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": "Confirm curry ingredients.",
+      "dish": "Japanese curry over rice",
+      "salad": false,
+      "image": "photos/48.jpg"
+    },
+    {
+      "photoNumber": 49,
+      "date": "2022-01-12",
+      "main": [
+        "Tofu",
+        "lily root",
+        "wood ear mushrooms"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": "Confirm lily ingredient and broccoli.",
+      "displayTitle": "Tofu with lily root and mushrooms",
+      "vegetarian": true,
+      "dish": "Steamed tofu, lily root and mushroom medley",
+      "salad": false,
+      "image": "photos/49.jpg"
+    },
+    {
+      "photoNumber": 50,
+      "date": "2022-01-26",
+      "main": [
+        "Rice noodles",
+        "dumplings",
+        "choy"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "scallions"
+      ],
+      "confirm": "Confirm noodle and dumpling types.",
+      "dish": "Rice and dumpling noodle soup",
+      "salad": false,
+      "image": "photos/50.jpg"
+    },
+    {
+      "photoNumber": 51,
+      "date": "2022-01-27",
+      "main": [
+        "Tofu",
+        "bell peppers",
+        "onions",
+        "Trader Joe’s curry sauce"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "dish": "Tofu with peppers and onions in TJ’s curry sauce",
+      "salad": false,
+      "image": "photos/51.jpg"
+    },
+    {
+      "photoNumber": 53,
+      "date": "2022-04-01",
+      "main": [
+        "Tomatoes",
+        "eggs",
+        "beef"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "peanuts"
+      ],
+      "confirm": null,
+      "displayTitle": "Eggs, beef and tomatoes over rice",
+      "dish": "Tomato and eggs over rice",
+      "salad": false,
+      "image": "photos/53.jpg"
+    },
+    {
+      "photoNumber": 55,
+      "date": "2022-08-24",
+      "main": [
+        "Sea bass"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "scallions"
+      ],
+      "confirm": null,
+      "displayTitle": "Sea bass with scallion chili sauce",
+      "dish": "Steamed sea bass with scallion chili sauce",
+      "salad": false,
+      "image": "photos/55.jpg"
+    },
+    {
+      "photoNumber": 56,
+      "date": "2022-08-26",
+      "main": [
+        "Black cod"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "scallions"
+      ],
+      "confirm": null,
+      "dish": "Black cod in scallion oil sauce",
+      "salad": false,
+      "image": "photos/56.jpg"
+    },
+    {
+      "photoNumber": 57,
+      "date": "2022-09-02",
+      "main": [
+        "Shrimp",
+        "rice noodles",
+        "bell peppers"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "red onions",
+        "cilantro"
+      ],
+      "confirm": "Confirm other toppings and broth.",
+      "dish": "Shrimp rice noodle soup",
+      "salad": false,
+      "image": "photos/57.jpg"
+    },
+    {
+      "photoNumber": 58,
+      "date": "2022-09-12",
+      "main": [
+        "Pickled vegetables",
+        "marinated tofu",
+        "edamame"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": "Confirm rice and vegetable type.",
+      "displayTitle": "Tofu strips and edamame with salted vegetables",
+      "vegetarian": true,
+      "dish": "Salted vegetables with tofu strips and edamame",
+      "salad": false,
+      "image": "photos/58.jpg"
+    },
+    {
+      "photoNumber": 59,
+      "date": "2022-09-22",
+      "main": [
+        "Dried tofu",
+        "celery",
+        "carrots"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "vegetarian": true,
+      "dish": "Dried tofu with celery",
+      "salad": false,
+      "image": "photos/59.jpg"
+    },
+    {
+      "photoNumber": 62,
+      "date": "2022-09-29",
+      "main": [
+        "Rice noodles",
+        "choy",
+        "bean sprouts",
+        "taro"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "cilantro",
+        "red onions"
+      ],
+      "confirm": "Confirm protein and broth.",
+      "dish": "Rice noodle soup",
+      "salad": false,
+      "image": "photos/62.jpg"
+    },
+    {
+      "photoNumber": 63,
+      "date": "2022-10-04",
+      "main": [
+        "Pickled vegetables",
+        "broad beans",
+        "ground beef"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "displayTitle": "Ground beef with pickled vegetables and broad beans",
+      "dish": "Pickled vegetables with broad beans and ground beef",
+      "salad": false,
+      "image": "photos/63.jpg"
+    },
+    {
+      "photoNumber": 64,
+      "date": "2022-10-17",
+      "main": [
+        "Soft tofu",
+        "wood ear mushrooms",
+        "lily shoots",
+        "shiitake mushrooms"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "displayTitle": "Tofu and mushroom medley",
+      "vegetarian": true,
+      "dish": "Steamed tofu and mushroom medley",
+      "salad": false,
+      "image": "photos/64.jpg"
+    },
+    {
+      "photoNumber": 65,
+      "date": "2022-10-25",
+      "main": [
+        "Dried tofu",
+        "bitter melon"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "black bean sauce"
+      ],
+      "confirm": null,
+      "vegetarian": true,
+      "dish": "Dried tofu with bitter melon and mushrooms",
+      "salad": false,
+      "image": "photos/65.jpg"
+    },
+    {
+      "photoNumber": 66,
+      "date": "2022-11-07",
+      "main": [
+        "Plant-based ground beef",
+        "clay pot vegetable"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "displayTitle": "Plant-based beef and vegetables in a clay pot",
+      "vegetarian": true,
+      "dish": "Clay pot vegetables with beefless ground beef",
+      "salad": false,
+      "image": "photos/66.jpg"
+    },
+    {
+      "photoNumber": 67,
+      "date": "2022-12-07",
+      "main": [
+        "Branzino"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "scallions"
+      ],
+      "confirm": "Confirm rice variety.",
+      "dish": "Branzino in scallion oil sauce",
+      "salad": false,
+      "image": "photos/67.jpg"
+    },
+    {
+      "photoNumber": 68,
+      "date": "2023-01-26",
+      "main": [
+        "Sea bass"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "chili oil"
+      ],
+      "confirm": null,
+      "displayTitle": "Sea bass with chili oil",
+      "dish": "Steamed sea bass with chili oil",
+      "salad": false,
+      "image": "photos/68.jpg"
+    },
+    {
+      "photoNumber": 69,
+      "date": "2023-02-03",
+      "main": [
+        "chinese Eggplant"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "miso paste"
+      ],
+      "confirm": null,
+      "displayTitle": "Eggplant with miso glaze",
+      "vegetarian": true,
+      "dish": "Miso-glazed eggplant",
+      "salad": false,
+      "image": "photos/69.jpg"
+    },
+    {
+      "photoNumber": 71,
+      "date": "2023-03-16",
+      "main": [
+        "Pork"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "displayTitle": "Pork with vegetables, roasted",
+      "dish": "Roast pork with vegetables",
+      "salad": false,
+      "image": "photos/71.jpg"
+    },
+    {
+      "photoNumber": 72,
+      "date": "2023-03-27",
+      "main": [
+        "Chicken"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "curry sauce or powder"
+      ],
+      "confirm": "Confirm salad vegetables and dressing.",
+      "displayTitle": "Chicken tenderloin with curry and salad",
+      "dish": "Curried chicken tenderloin with salad",
+      "salad": false,
+      "image": "photos/72.jpg"
+    },
+    {
+      "photoNumber": 74,
+      "date": "2023-04-11",
+      "main": [
+        "Beef",
+        "carrots",
+        "daikon"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": "Confirm root vegetables and grain.",
+      "displayTitle": "Beef with root vegetables, braised",
+      "dish": "Braised beef with root vegetables",
+      "salad": false,
+      "image": "photos/74.jpg"
+    },
+    {
+      "photoNumber": 75,
+      "date": "2023-04-18",
+      "main": [
+        "Chickpeas",
+        "frozen vegetables",
+        "Trader Joe’s red curry sauce"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": "Confirm vegetable mix and rice.",
+      "displayTitle": "Chickpeas and vegetables in TJ’s curry sauce",
+      "dish": "Vegetable medley in TJ’s curry sauce",
+      "salad": false,
+      "image": "photos/75.jpg"
+    },
+    {
+      "photoNumber": 76,
+      "date": "2023-04-19",
+      "main": [
+        "Plant-based beef strips",
+        "bitter melon"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "black bean sauce"
+      ],
+      "confirm": "Confirm green side.",
+      "displayTitle": "Plant-based beef with bitter melon in black bean sauce",
+      "vegetarian": true,
+      "dish": "Beefless beef with bitter melon in black bean sauce",
+      "salad": false,
+      "image": "photos/76.jpg"
+    },
+    {
+      "photoNumber": 77,
+      "date": "2023-04-23",
+      "main": [
+        "Chinese eggplant"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "seaweed",
+        "miso paste",
+        "sushi rice"
+      ],
+      "confirm": "Timestamp-only filename. Confirm main, sides, and seasonings.",
+      "displayTitle": "Miso eggplant and onigiri",
+      "dish": "Miso Eggplant and Onigiri",
+      "salad": false,
+      "image": "photos/77.jpg"
+    },
+    {
+      "photoNumber": 78,
+      "date": "2023-10-13",
+      "main": [
+        "Chinese chives",
+        "sweet potato"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": "Timestamp-only filename. Confirm main and glaze.",
+      "displayTitle": "Eggs with chives and sweet potatoes",
+      "dish": "Chive egg and sweet potatoes",
+      "salad": false,
+      "image": "photos/78.jpg"
+    },
+    {
+      "photoNumber": 79,
+      "date": "2023-10-18",
+      "main": [
+        "Dried tofu",
+        "bamboo shoots",
+        "carrots",
+        "wood ear mushrooms"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "vegetarian": true,
+      "dish": "Dried tofu with bamboo, carrots and wood ear",
+      "salad": false,
+      "image": "photos/79.jpg"
+    },
+    {
+      "photoNumber": 82,
+      "date": "2024-08-09",
+      "main": [
+        "Ramen noodles",
+        "carrots"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "scallions"
+      ],
+      "confirm": "Confirm toppings and type of cabbage.",
+      "dish": "Pan-fried ramen noodles",
+      "salad": false,
+      "image": "photos/82.jpg"
+    },
+    {
+      "photoNumber": 83,
+      "date": "2024-09-13",
+      "main": [
+        "Fried tofu pockets",
+        "sushi rice",
+        "kani",
+        "avocado",
+        "cucumber",
+        "seaweed salad"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": "Confirm toppings and sides.",
+      "displayTitle": "Tofu pocket inari sushi with kani",
+      "dish": "Inari sushi",
+      "salad": false,
+      "image": "photos/83.jpg"
+    },
+    {
+      "photoNumber": 84,
+      "date": "2024-10-11",
+      "main": [
+        "Soba noodles",
+        "corn",
+        "bok choy",
+        "menma",
+        "shrimp",
+        "bok choy"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": "Confirm broth and toppings. Bok choy is in the bowl.",
+      "displayTitle": "Shrimp soba ramen",
+      "dish": "Soba ramen noodles",
+      "salad": false,
+      "image": "photos/84.jpg"
+    },
+    {
+      "photoNumber": 86,
+      "date": "2025-03-20",
+      "main": [
+        "Pasta",
+        "gochujang",
+        "silken tofu"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "scallions"
+      ],
+      "confirm": null,
+      "displayTitle": "Tofu and gochujang pasta",
+      "vegetarian": true,
+      "dish": "Gochujang pasta",
+      "salad": false,
+      "image": "photos/86.jpg"
+    },
+    {
+      "photoNumber": 87,
+      "date": "2025-05-14",
+      "main": [
+        "Bean curd",
+        "wood ear mushrooms",
+        "carrots"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "scallions"
+      ],
+      "confirm": null,
+      "displayTitle": "Bean curd with wood ear and carrots",
+      "vegetarian": true,
+      "dish": "Spiced bean curd with wood ear and carrots",
+      "salad": false,
+      "image": "photos/87.jpg"
+    },
+    {
+      "photoNumber": 88,
+      "date": "2025-06-13",
+      "main": [
+        "Firm tofu",
+        "lo mein noodles"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "red onion",
+        "scallions"
+      ],
+      "confirm": "Confirm remaining vegetables.",
+      "dish": "Tofu lo mein",
+      "salad": false,
+      "image": "photos/88.jpg"
+    },
+    {
+      "photoNumber": 90,
+      "date": "2025-08-25",
+      "main": [
+        "Daikon",
+        "clay pot vegetable"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": "Confirm other clay pot ingredients.",
+      "dish": "Clay pot vegetables with daikon",
+      "salad": false,
+      "image": "photos/90.jpg"
+    },
+    {
+      "photoNumber": 91,
+      "date": "2025-09-16",
+      "main": [
+        "Tofu",
+        "bell peppers",
+        "onions",
+        "Trader Joe’s yellow curry sauce"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "dish": "Tofu with peppers and onions in TJ’s curry sauce",
+      "salad": false,
+      "image": "photos/91.jpg"
+    },
+    {
+      "photoNumber": 92,
+      "date": "2025-10-29",
+      "main": [
+        "Chickpeas",
+        "spinach"
+      ],
+      "picturedSides": [],
+      "addIns": [
+        "naan"
+      ],
+      "confirm": "Confirm greens and salad.",
+      "displayTitle": "Chickpeas and spinach (chana saag)",
+      "vegetarian": true,
+      "dish": "Chana saag",
+      "salad": false,
+      "image": "photos/92.jpg"
+    },
+    {
+      "photoNumber": 94,
+      "date": "2026-03-25",
+      "main": [
+        "Tofu",
+        "tikka masala sauce"
+      ],
+      "picturedSides": [],
+      "addIns": [],
+      "confirm": null,
+      "dish": "Tofu tikka masala",
+      "salad": false,
+      "image": "photos/94.jpg"
+    }
+  ]
+}
